@@ -83,9 +83,7 @@
 ![](../img/alpha/Snipaste_2025-10-01_16-00-52.jpg)
 ![](../img/alpha/Snipaste_2025-10-01_16-03-48.jpg)
 
-```
-0x38625bfef9f98b1fa01dfcb2f55580f7b2e83a1b
-```
+
 **先转1-2u试试水，收到后，再转大额**
 
 ---

@@ -4,3 +4,15 @@
 | <a href="../html/bass.html">B站字幕转文字稿</a>  |
 | <a href="../html/merge.html">文件合并</a>  |
 
+
+## git
+
+```sh
+
+git add .
+
+git commit -m "更新xxx"
+
+git push origin main
+
+```

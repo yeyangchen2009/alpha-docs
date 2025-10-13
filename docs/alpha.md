@@ -43,10 +43,34 @@
 ![](../img/alpha/sp20250928_101546_321.png)
 ![](../img/alpha/sp20250928_101600_361.png)
 ![](../img/alpha/sp20250928_101611_992.png)
+
+### 每日刷分
 ![](../img/alpha/sp20250928_101624_783.png)
 ![](../img/alpha/sp20250928_101636_888.png)
 ![](../img/alpha/sp20250928_101643_640.png)
 ![](../img/alpha/sp20250928_101653_813.png)
+
+## 反向订单速刷法
+### 视频演示
+
+<div style="text-align: center;">
+  <table style="display: inline-block;">
+    <tr>
+      <td style="padding: 10px;">
+        <video controls width="350" height="756">
+          <source src="../videos/反向订单速刷法.mp4" type="video/mp4">
+          您的浏览器不支持 HTML5 视频播放器。
+        </video>
+      </td>
+      <td style="padding: 10px;">
+        <video controls width="350" height="756">
+          <source src="../videos/反向订单.mp4" type="video/mp4">
+          您的浏览器不支持 HTML5 视频播放器。
+        </video>
+      </td>
+    </tr>
+  </table>
+</div>
 
 ---
 
@@ -56,6 +80,22 @@
 
 ### 闪兑一下
 ![](../img/alpha/sp20251010_102055_867.png)
+
+### 视频演示
+
+<div style="text-align: center;">
+  <table style="display: inline-block;">
+    <tr>
+      <td style="padding: 10px;">
+        <video controls width="350" height="756">
+          <source src="../videos/领取空投.mp4" type="video/mp4">
+          您的浏览器不支持 HTML5 视频播放器。
+        </video>
+      </td>
+      <td style="padding: 10px; width: 350px; height: 756px;"></td>
+    </tr>
+  </table>
+</div>
 
 ---
 

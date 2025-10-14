@@ -3,7 +3,7 @@
 
 ## 常用网址
 
-- [币安Alpha空投日历](https://alpha123.uk/zh/)
+- [Alpha空投日历](https://alpha123.uk/zh/)
 
 
 - [币安网站（fq）](https://www.binance.com/zh-CN/my/wallet/account/overview)
@@ -45,6 +45,10 @@
 ![](../img/alpha/sp20250928_101611_992.png)
 
 ### 每日刷分
+
+- [Alpha稳定度](https://alpha123.uk/zh/stability/)
+
+![](../img/alpha/sp20251013_154314_506.png)
 ![](../img/alpha/sp20250928_101624_783.png)
 ![](../img/alpha/sp20250928_101636_888.png)
 ![](../img/alpha/sp20250928_101643_640.png)

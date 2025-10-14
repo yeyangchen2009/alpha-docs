@@ -5,7 +5,13 @@ origin  https://github.com/yeyangchen2009/alpha-docs.git (push)
 
 PS D:\Code\alpha> git add .
 
-PS D:\Code\alpha> git commit -m "更新xxx"
+PS D:\Code\alpha> git commit -m "更新 xxx"
 
 PS D:\Code\alpha> git push origin main
+
+## 一次性提交
+
+PS D:\Code\alpha> git add .; git commit -m "更新 xxx"; git push origin main
+
+
 

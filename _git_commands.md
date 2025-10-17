@@ -11,6 +11,8 @@ PS D:\Code\alpha> git push origin main
 
 ## 一次性提交
 
+powershell
+
 PS D:\Code\alpha> git add .; git commit -m "更新 xxx"; git push origin main
 
 

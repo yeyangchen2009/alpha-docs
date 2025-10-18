@@ -10,6 +10,13 @@
 
 ```sh
 
+git remote -v
+
+git push origin main
+git push github main
+git push gitee main
+
+
 powershell
 
 git add .

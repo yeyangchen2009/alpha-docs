@@ -95,7 +95,6 @@
           <source src="../videos/领取空投.mp4" type="video/mp4">
           您的浏览器不支持 HTML5 视频播放器。
         </video>
-      </td>
       <td style="padding: 10px; width: 350px; height: 756px;"></td>
     </tr>
   </table>

@@ -52,7 +52,7 @@ setx ANTHROPIC_SMALL_FAST_MODEL "glm-4.5"
 
 由于我们通过环境变量注入了 API Key，这里选择‘Anthropic Console account’，程序会自动从环境变量中读取密钥信息，从而跳过官方的登录流程。
 
-![](../img/ClaudeCode/sp20251022_164508_371.png)
+![](../img/ClaudeCode/sp20251022_164508_371.jpg)
 
 进入到安全提示页面，直接回车
 提示你是否要信任当前工作目录，选择Yes即可

@@ -33,6 +33,8 @@ git add .; git commit -m "更新 xxx"; git push origin main
 
 ## Claude Code 安装及网络配置
 
+[Claude Code要求什么网络才能访问?](https://linux.do/t/topic/761257)
+
 ![](../img/ClaudeCode/sp20251022_102021_402.png)
 
 安装命令

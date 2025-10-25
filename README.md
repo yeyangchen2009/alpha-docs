@@ -4,4 +4,6 @@
 
 [在线工具](/docs/xgj.md)
 
-[ClaudeCode安装教程](/docs/ClaudeCode.md)
+[Node.js 安装教程](/docs/Node.js安装教程.md)
+
+[ClaudeCode 安装教程](/docs/ClaudeCode.md)

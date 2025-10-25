@@ -1,6 +1,6 @@
 1、windows 安装 NodeJS
 
-NodeJS官网地址：
+NodeJS 官网地址：
 [https://nodejs.org/zh-cn/download](https://nodejs.org/zh-cn/download)
 
 直接下载
@@ -48,11 +48,15 @@ NodeJS官网地址：
 完成就可以了。
 
 3、安装完成后运行以下命令检查是否安装成功。
-打开 cmd 运行界面
+
+键盘按下 `Win+R` 打开 cmd 运行界面
+
+![](..\img\nodejs\sp20251025_105707_478.png)
 
 ![](..\img\nodejs\sp20251024_121028_633.png)
 
 然后输入下面的命令
+
 ```Shell
 node -v
 ```
@@ -64,4 +68,3 @@ npm -v
 ![](..\img\nodejs\sp20251024_121057_760.png)
 
 看到输出正常的版本号，就表示可以用了。
-

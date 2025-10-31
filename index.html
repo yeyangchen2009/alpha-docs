@@ -227,24 +227,24 @@
 	 	theme: 'classic',
 	 	tabComments: true,
 	 	tabHeadings: true
-	  },
+	  }
 	  
       // 自定义插件
-      plugins: [
-        // 编辑按钮和页脚插件
-        function (hook, vm) {
-          hook.afterEach(function (html) {
-            var footer = 
-              '<div style="text-align: center; padding: 20px; color: #666; border-top: 1px solid #eee; margin-top: 40px;">\n' +
-              '<p>📚 <strong>hello</strong> | 📖 <em>world</em></p>\n' +
-              '<p style="font-size: 0.9em;">最后更新: ' + new Date().toLocaleDateString('zh-CN') + 
-              // ' | <a href="https://github.com" target="_blank">GitHub</a>' +
-              ' | <a href="#/README">hello world</a></p>\n' +
-              '</div>';
-            return html + footer;
-          });
-        }
-      ]
+      // plugins: [
+      //   // 编辑按钮和页脚插件
+      //   function (hook, vm) {
+      //     hook.afterEach(function (html) {
+      //       var footer = 
+      //         '<div style="text-align: center; padding: 20px; color: #666; border-top: 1px solid #eee; margin-top: 40px;">\n' +
+      //         '<p>📚 <strong>hello</strong> | 📖 <em>world</em></p>\n' +
+      //         '<p style="font-size: 0.9em;">最后更新: ' + new Date().toLocaleDateString('zh-CN') + 
+      //         // ' | <a href="https://github.com" target="_blank">GitHub</a>' +
+      //         ' | <a href="#/README">hello world</a></p>\n' +
+      //         '</div>';
+      //       return html + footer;
+      //     });
+      //   }
+      // ]
     }
   </script>
   

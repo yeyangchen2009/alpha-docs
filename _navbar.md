@@ -26,4 +26,4 @@
 - [杂记](docs/杂记/README.md)
 
   - [alpha](docs/杂记/alpha.md)
-  - [xxbook](docs/杂记/xxbook.md)
+  - [小学课本](docs/杂记/小学课本.md)

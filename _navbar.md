@@ -2,15 +2,26 @@
 
 - [目录](/README.md)
 
-- [alpha](/docs/alpha.md)
+- AI
 
-- [在线工具](/docs/xgj.md)
+  - [人工智能训练师](docs/AI/人工智能训练师.md)
+  - [补贴申领](docs/AI/补贴申领.md)
 
-- 教程
-  - [Node.js 安装教程](/docs/Node.js安装教程.md)
-  - [ClaudeCode 安装教程](/docs/ClaudeCode.md)
-  - [人工智能训练师](/docs/人工智能训练师.md)
-  - [补贴申领](/docs/补贴申领.md)
-  - [针灸](/docs/zhenjiu.md)
-  - [楞严经](/docs/楞严经.md)
-  - [选读](/docs/选读.md)
+- code
+
+  - [ClaudeCode](docs/code/ClaudeCode.md)
+  - [Node.js 安装教程](docs/code/Node.js安装教程.md)
+  - [xgj](docs/code/xgj.md)
+
+- 佛家
+
+  - [楞严经](docs/佛家/楞严经.md)
+  - [选读](docs/佛家/选读.md)
+
+- 医家
+
+  - [针灸](docs/医家/针灸.md)
+
+- 杂记
+
+  - [alpha](docs/杂记/alpha.md)

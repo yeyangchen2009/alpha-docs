@@ -1,21 +1,10 @@
-- [返回上一级](../)
+- [首页](/README.md)
+- [docs](docs/README.md)
 
 ---
 
-- [alpha](docs/alpha.md)
-
-- [在线工具](docs/xgj.md)
-
-- [Node.js 安装教程](/docs/Node.js安装教程.md)
-
-- [ClaudeCode 安装教程](/docs/ClaudeCode.md)
-
-- [人工智能训练师](/docs/人工智能训练师.md)
-
-- [补贴申领](/docs/补贴申领.md)
-
-- [针灸](/docs/zhenjiu.md)
-
-- [楞严经](/docs/楞严经.md)
-
-- [选读](/docs/选读.md)
+- [AI](docs/AI/README.md)
+- [code](docs/code/README.md)
+- [佛家](docs/佛家/README.md)
+- [医家](docs/医家/README.md)
+- [杂记](docs/杂记/README.md)

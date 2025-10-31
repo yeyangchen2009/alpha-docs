@@ -1,0 +1,15 @@
+# code
+
+本目录包含 3 个文档文件和 0 个子目录。
+
+## 文件列表
+
+| 文件名称 | 预估字数 | 大小 |
+|---------|---------|------|
+| [ClaudeCode](docs/code/ClaudeCode.md) | 877 字 | 2.57 KB |
+| [Node.js安装教程](docs/code/Node.js安装教程.md) | 438 字 | 1.28 KB |
+| [xgj](docs/code/xgj.md) | 160 字 | 479 B |
+
+---
+
+> 本README文件由系统自动生成，请勿手动修改。

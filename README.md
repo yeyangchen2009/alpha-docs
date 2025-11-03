@@ -2,11 +2,11 @@
 
 | 归类 | 书籍数量 | 预估字数 | 大小 |
 | --- | --- | --- | --- |
-| [docs](docs/README.md) | 527 | 2713026 字 | 7.76 MB |
+| [docs](docs/README.md) | 528 | 2743004 字 | 7.85 MB |
 | [AI](docs/AI/README.md) | 4 | 35560 字 | 104.18 KB |
-| [code](docs/code/README.md) | 6 | 3073 字 | 9 KB |
+| [code](docs/code/README.md) | 6 | 3093 字 | 9.06 KB |
 | [佛家](docs/佛家/README.md) | 4 | 90140 字 | 264.08 KB |
-| [儒家](docs/儒家/README.md) | 2 | 83 字 | 247 B |
+| [儒家](docs/儒家/README.md) | 3 | 30021 字 | 87.95 KB |
 | [医家](docs/医家/README.md) | 5 | 319159 字 | 935.03 KB |
 | [杂记](docs/杂记/README.md) | 4 | 26982 字 | 79.05 KB |
 | [稳健理财](docs/稳健理财/README.md) | 498 | 2237215 字 | 6.4 MB |

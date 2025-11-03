@@ -19,6 +19,10 @@
   - [楞严经](docs/佛家/楞严经.md)
   - [选读](docs/佛家/选读.md)
 
+- [儒家](docs/儒家/README.md)
+
+  - [唐诗三百首](docs/儒家/唐诗三百首.md)
+
 - [医家](docs/医家/README.md)
 
   - [针灸歌诀](docs/医家/针灸.md)

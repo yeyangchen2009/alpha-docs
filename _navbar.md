@@ -26,6 +26,7 @@
 - 稳健理财
 
   - [迟老师2024](docs/迟老师2024/README.md)
+  - [迟早有财](docs/迟早有财商学院/README.md)
 
 - [杂记](docs/杂记/README.md)
 

@@ -1,6 +1,6 @@
 # code
 
-本目录包含 3 个文档文件和 0 个子目录。
+本目录包含 4 个文档文件和 0 个子目录。
 
 ## 文件列表
 
@@ -8,6 +8,7 @@
 |---------|---------|------|
 | [ClaudeCode](docs/code/ClaudeCode.md) | 884 字 | 2.59 KB |
 | [Node.js安装教程](docs/code/Node.js安装教程.md) | 451 字 | 1.32 KB |
+| [Word转md](docs/code/Word转md.md) | 1351 字 | 3.96 KB |
 | [xgj](docs/code/xgj.md) | 160 字 | 479 B |
 
 ---

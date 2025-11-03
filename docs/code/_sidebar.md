@@ -6,5 +6,6 @@
 
 * [ClaudeCode](docs/code/ClaudeCode.md)
 * [Node.js安装教程](docs/code/Node.js安装教程.md)
+* [Word转md](docs/code/Word转md.md)
 * [xgj](docs/code/xgj.md)
 

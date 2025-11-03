@@ -11,6 +11,7 @@
 
   - [ClaudeCode](docs/code/ClaudeCode.md)
   - [Node.js 安装教程](docs/code/Node.js安装教程.md)
+  - [Word转md](docs/code/Word转md.md)
   - [xgj](docs/code/xgj.md)
 
 - [佛家](docs/佛家/README.md)
@@ -20,7 +21,8 @@
 
 - [医家](docs/医家/README.md)
 
-  - [针灸](docs/医家/针灸.md)
+  - [针灸歌诀](docs/医家/针灸.md)
+  - [华夏针灸学](docs/医家/华夏针灸学.md)
   - [针灸辑要](docs/医家/针灸辑要.md) 
 
 - 稳健理财

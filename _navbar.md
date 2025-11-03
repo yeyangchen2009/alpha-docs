@@ -23,6 +23,10 @@
   - [针灸](docs/医家/针灸.md)
   - [针灸辑要](docs/医家/针灸辑要.md) 
 
+- 稳健理财
+
+  - [迟老师2024](docs/迟老师2024/README.md)
+
 - [杂记](docs/杂记/README.md)
 
   - [alpha](docs/杂记/alpha.md)

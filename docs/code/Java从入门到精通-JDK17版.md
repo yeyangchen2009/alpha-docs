@@ -8,11 +8,11 @@
 
 ### Java基础全程脉络图
 
-![Java基础全程脉络图](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image1.png)
+![Java基础全程脉络图](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image1.png)
 
 ### 1.2 本章专题与脉络
 
-![第1阶段：Java基本语法-第01章](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image2.png)
+![第1阶段：Java基本语法-第01章](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image2.png)
 
 ## 2. 抽丝剥茧话Java
 
@@ -20,15 +20,15 @@
 
 -   `麦可思研究院`发布了《**2022年中国大学生就业报告**》，针对2021届毕业生收入较高的本科专业排行榜：
 
-![img](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image3.jpeg)
+![img](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image3.jpeg)
 
 -   `麦可思研究院`发布过《**2021年中国大学生就业报告**》，应届本科毕业生就业数量较大的前十位行业类的就业质量：
 
-![jiuyezhiliang1](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image4.jpeg)
+![jiuyezhiliang1](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image4.jpeg)
 
 -   报告还对毕业三年后的2017届毕业生所在十大行业进行了统计：
 
-![jiuyezhiliang2](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image5.jpeg)
+![jiuyezhiliang2](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image5.jpeg)
 
 -   从国家统计局发布的2021年全国平均工资来看，不管在城镇非私营单位还是私营单位，`IT``业均为最高`。
 
@@ -36,7 +36,7 @@
 
 过去不能代表未来！互联网是否依旧靠谱？！
 
-![image-20220523002428542](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image6.png)
+![image-20220523002428542](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image6.png)
 
 > > 2014 年至 2018 年间，我国网民规模从 6.49 亿增长为 8.29 亿，增幅为
 > > `27.5%`。同一时间段，全国移动互联网接入的流量却从 20.6EB 增长到了
@@ -51,7 +51,7 @@
 
 ### 2.3 IT行业岗位分析
 
-![image-20220522234544537](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image7.png)
+![image-20220522234544537](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image7.png)
 
 **软件开发，是进入互联网IT圈最好的选择之一！**
 
@@ -65,21 +65,21 @@
 
 ### 2.4 软件开发之Java开发
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image8.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image8.png)
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image9.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image9.png)
 
 > **移动应用领域（集成Android平台）**：Java在Android端是主要开发的语言，占有重要的地位。
 
-![image-20220511092649122](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image10.png)
+![image-20220511092649122](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image10.png)
 
-![20220608_160310](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image11.jpeg)
+![20220608_160310](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image11.jpeg)
 
 > **企业级应用领域（JavaEE后台）**：用来开发企业级的应用程序，大型网站如淘宝、京东、12306，以及各大物流、银行、金融、社交、医疗、交通、各种OA系统等都是用JavaEE技术开发的。
 
--   ![image-20220511090528043](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image12.png)
+-   ![image-20220511090528043](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image12.png)
 
-> **大数据分析、人工智能领域**：流行的大数据框架，如Hadoop、Flink都是用Java编写的。Spark使用Scala编写，但可以用Java开发应用。![image-20220511091647358](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image13.png)![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image14.png)
+> **大数据分析、人工智能领域**：流行的大数据框架，如Hadoop、Flink都是用Java编写的。Spark使用Scala编写，但可以用Java开发应用。![image-20220511091647358](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image13.png)![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image14.png)
 >
 > Eversoft公司在提到2022年Java发展趋势时写道：
 
@@ -104,11 +104,11 @@
 
 ### 2.6 八卦一下程序员
 
-![image-20220602105134523](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image15.png)
+![image-20220602105134523](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image15.png)
 
 还可以是：
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image16.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image16.png)
 
 ### 2.7 Java系列课程体系
 
@@ -116,7 +116,7 @@
 
 ### 2.8 Java职业晋升路线图
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image17.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image17.png)
 
 薪资数据统计来源：拉勾网
 
@@ -124,7 +124,7 @@
 
 ### 3.1 计算机组成：硬件+软件
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image18.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image18.png)
 
 ### 3.2 CPU、内存与硬盘
 
@@ -148,17 +148,17 @@
 
 -   断电后数据丢失。
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image19.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image19.png)
 
 ### 3.3 输入设备：键盘输入
 
 > 熟悉指法
 
-![image-20220517100223784](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image20.png)
+![image-20220517100223784](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image20.png)
 
 不熟悉键盘的小伙伴，可以"`金山打字通`"走起了。坚决杜绝`二指禅`！！
 
-![image-20220517100543176](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image21.png)
+![image-20220517100543176](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image21.png)
 
 ## 4. 软件相关介绍
 
@@ -170,11 +170,11 @@
 
 系统软件：
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image22.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image22.png)
 
 应用软件：
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image23.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image23.png)
 
 ### 4.2 人机交互方式
 
@@ -184,7 +184,7 @@
 > **命令行方式**（Command Line
 > Interface，CLI），需要在控制台输入特定的`指令`，让计算机完成一些操作。需要记忆一些指令，较为麻烦。
 
--   ![img](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image24.jpeg)
+-   ![img](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image24.jpeg)
 
 ### 4.3 常用的DOS命令
 
@@ -197,7 +197,7 @@ System，磁盘操作系统）是Microsoft公司在Windows之前推出的一个�
 
 > 按下Windows+R键盘，打开运行窗口，输入cmd回车，进入到DOS的操作窗口。
 
--   ![image-20220520100110104](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image25.png)
+-   ![image-20220520100110104](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image25.png)
 
 **常用指令：**
 
@@ -273,7 +273,7 @@ System，磁盘操作系统）是Microsoft公司在Windows之前推出的一个�
 
 -   这种语言本质上是计算机能识别的唯一语言，人类很难理解。可以大胆想象\"`此时的程序员``99.9%``都是异类！`\"
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image26.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image26.png)
 
 > **第二代：汇编语言（相当于人类的青铜&铁器时代）**
 >
@@ -283,7 +283,7 @@ System，磁盘操作系统）是Microsoft公司在Windows之前推出的一个�
 
 -   缺点：汇编语言是`面向机器的`，不同计算机机型特点不同，因此会有不同的汇编语言，彼此之间`不能通用`。程序不易移植，较难调试。
 
-![image-20220309223725671](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image27.png)
+![image-20220309223725671](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image27.png)
 
 > 比起机器语言，汇编大大进步了，是机器语言向更高级的语言进化的`桥梁`。目前仍然应用于工业电子编程领域、软件的加密解密、计算机病毒分析等。
 >
@@ -291,13 +291,13 @@ System，磁盘操作系统）是Microsoft公司在Windows之前推出的一个�
 >
 > 高级语言发展于20世纪50年代中叶到70年代，是一种`接近于人们使用习惯`的程序设计语言。它允许程序员使用`接近日常英语`的指令来编写程序，程序中的符号和算式也与`日常用的数学式子`差不多，接近于自然语言和数学语言，容易为人们掌握。比如：
 
--   ![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image28.png)
+-   ![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image28.png)
 
 > 高级语言`独立于机器`，有一定的通用性；计算机不能直接识别和执行用高级语言编写的程序，需要使用编译器或者解释器，`转换为机器语言`才能被识别和执行。
 
-![image-20211218092630678](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image29.png)
+![image-20211218092630678](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image29.png)
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image30.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image30.png)
 
 此外，高级语言按照程序设计方法的不同，又分为：`面向过程的语言`、`面向对象的语言`。
 
@@ -318,19 +318,19 @@ TIOBE
 工程师数量，Google、Bing、Yahoo!
 、Wikipedia、Amazon、Youtube和百度这些主流的搜索引擎，也将作为排名权重的参考指标。
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image31.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image31.png)
 
 计算机语言走势
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image32.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image32.png)
 
 ### 5.4 编程语言，该学哪个？
 
-![image-20220310151657860](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image33.png)
+![image-20220310151657860](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image33.png)
 
 网传的编程语言鄙视链：
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image34.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image34.png)
 
 **C语言：万物之源**
 
@@ -440,7 +440,7 @@ Gosling团队率先创造了这个语言，并命名为"`Oak`\"（起名的原�
 
 随着20世纪90年代互联网的发展，Sun公司发现该语言在互联网上应用的前景，于是改造了Oak，于1995年5月以Java的名称正式发布。（Java是印度尼西亚`爪哇岛`的英文名称，因盛产咖啡而闻名。）
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image35.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image35.png)
 
 **发展阶段：**
 
@@ -487,7 +487,7 @@ Gosling团队率先创造了这个语言，并命名为"`Oak`\"（起名的原�
 
 ### 6.3 Java之父
 
-![image-20220310152923961](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image36.png)
+![image-20220310152923961](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image36.png)
 
 -   `詹姆斯``·``高斯林``(James Gosling)`先生以"Java
     技术之父"而闻名于世。他是Java
@@ -505,7 +505,7 @@ Gosling团队率先创造了这个语言，并命名为"`Oak`\"（起名的原�
 > "9.11"以前，SUN公司市值`超过``1000``亿`美元。
 > 但是没能利用Java构建一个强有力、可变现的生态系统，没打好Java这张牌。此后，互联网泡沫破裂，硬件需求大幅减少，它的市值在一个月之内跌幅超过90%。**SUN公司的成长用了20年，而衰落只用了1年！**
 
-![image-20220309230923533](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image37.png)
+![image-20220309230923533](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image37.png)
 
 > **Oracle 与 Google**
 >
@@ -537,7 +537,7 @@ Gosling团队率先创造了这个语言，并命名为"`Oak`\"（起名的原�
     8.        throw new ArrayIndexOutOfBoundsException(toIndex);
     9. }
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image38.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image38.png)
 
 ### 6.5 Java技术体系平台
 
@@ -566,7 +566,7 @@ Gosling团队率先创造了这个语言，并命名为"`Oak`\"（起名的原�
 
 -   此版本以前称为J2ME
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image39.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image39.png)
 
 > 注意：Android开发不等同于Java ME的开发
 
@@ -582,9 +582,9 @@ Gosling团队率先创造了这个语言，并命名为"`Oak`\"（起名的原�
 >
 > 如下是Java 8.0 Platform：
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image40.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image40.png)
 
-![image-20220310200731185](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image41.png)
+![image-20220310200731185](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image41.png)
 
 > 小结：
 >
@@ -594,9 +594,9 @@ Gosling团队率先创造了这个语言，并命名为"`Oak`\"（起名的原�
 
 ### 7.2 JDK版本选择
 
-![image-20221108221057540](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image42.png)
+![image-20221108221057540](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image42.png)
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image43.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image43.png)
 
 -   自Java 8版本发布以来，其后的每次更新，都会有小伙伴高呼：**Java8
     YYDS！**
@@ -609,7 +609,7 @@ JRebel 于2022年4月前后发布了《2022
 年Java生态系统状况报告》，报告中提到使用Java11 的占比最多，Java 8
 紧随其后，如下图。而此前2020年的报告显示，Java8占比达到了`84.48%`。
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image44.jpeg)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image44.jpeg)
 
 > 我的分析：
 >
@@ -623,7 +623,7 @@ JRebel 于2022年4月前后发布了《2022
 
 **高斯林说话：**
 
-![image-20220428151952049](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image45.png)
+![image-20220428151952049](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image45.png)
 
 **Spring框架说话：**
 
@@ -637,7 +637,7 @@ Framework 6和Spring Boot 3计划在2022年第四季度实现总体可用性的�
 **Spring
 官方说明：**`https://spring.io/blog/2022/01/20/spring-boot-3-0-0-m1-is-now-available`
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image46.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image46.png)
 
 > 意味着：springboot3.0
 > 是需要用java17和spring6.0为基础建设。如果从企业选型最新springboot3.0作为架构来说，它搭配jdk17肯定是标配了。
@@ -648,39 +648,39 @@ Framework 6和Spring Boot 3计划在2022年第四季度实现总体可用性的�
 
 -   下载步骤：如图所示，在官网底部选择Developers开发者
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image47.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image47.png)
 
 （1）在Developers页面中间的技术分类部分，选择`Java`，单击进入，如图所示：
 
-![image-20211019110551338](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image48.png)
+![image-20211019110551338](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image48.png)
 
 （2）这里展示的是最新Java版本，例如Java17。单击`Download Java`，然后选择具体的版本下载。
 
-![image-20211019110843394](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image49.png)
+![image-20211019110843394](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image49.png)
 
 （3）选择Download Java按钮后
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image50.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image50.png)
 
 （4）如果想安装Java8 可以选择如下位置：
 
-![image-20211019111150970](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image51.png)
+![image-20211019111150970](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image51.png)
 
 （5）选择Accept License Agreement，
 
-![image-20211019111252989](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image52.png)
+![image-20211019111252989](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image52.png)
 
 （6）注册或登录后下载：
 
-![image-20211019111922387](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image53.png)
+![image-20211019111922387](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image53.png)
 
 （7）如果需要安装其它版本，可以选择Java archive：
 
-![image-20220801004606762](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image54.png)
+![image-20220801004606762](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image54.png)
 
 接着进行选择下载即可：
 
-![image-20220801004648997](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image55.png)
+![image-20220801004648997](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image55.png)
 
 ### 7.4 JDK的安装
 
@@ -696,21 +696,21 @@ Framework 6和Spring Boot 3计划在2022年第四季度实现总体可用性的�
 
 （1）双击`jdk-17_windows-x64_bin.exe`文件，并单击下一步，如图所示：
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image56.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image56.png)
 
 （2）修改安装路径，单击更改，如图所示：
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image57.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image57.png)
 
 （3）将安装路径修改为`D:\develop_tools\jdk\jdk-17.0.2\`，并单击下一步，如图所示：
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image58.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image58.png)
 
 （4）稍后几秒，安装完成，如图所示：
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image59.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image59.png)
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image60.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image60.png)
 
 ### 7.5 配置path环境变量
 
@@ -728,11 +728,11 @@ Framework 6和Spring Boot 3计划在2022年第四季度实现总体可用性的�
 
 我们在`C:\Users\songhk`目录下使用javac命令，结果如下：
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image61.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image61.png)
 
 我们在JDK的安装目录的bin目录下使用javac命令，结果如下：
 
-![image-20220607113708022](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image62.png)
+![image-20220607113708022](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image62.png)
 
 我们不可能每次使用java.exe，javac.exe等工具的时候都进入到JDK的安装目录下，太麻烦了。这时就需要配置path环境变量。
 
@@ -742,38 +742,38 @@ Framework 6和Spring Boot 3计划在2022年第四季度实现总体可用性的�
 
 （1）打开桌面上的计算机，进入后在左侧找到`此电脑`，单击鼠标`右键`，选择`属性`，如图所示：
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image63.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image63.png)
 
 （2）选择`高级系统设置`，如图所示：
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image64.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image64.png)
 
 （3）在`高级`选项卡，单击`环境变量`，如图所示：
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image65.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image65.png)
 
 （4）在`系统变量`中，选中`Path` 环境变量，`双击`或者`点击编辑`
 ,如图所示：
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image66.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image66.png)
 
 （5）点击`新建`，填入`D:\develop_tools\jdk\jdk1.8.0_271\bin`
 ，并将此值`上移`到变量列表的首位。如图所示：
 
 -   编辑模式1：
 
-![image-20220607114102135](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image67.png)
+![image-20220607114102135](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image67.png)
 
 -   编辑模式2：（注意，结尾需要有英文模式下的;）
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image68.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image68.png)
 
 （6）环境变量配置完成，**重新开启**DOS命令行，在任意目录下输入`javac`
 或`java`命令或`java -version`，运行成功。
 
-![image-20220607114432286](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image69.png)
+![image-20220607114432286](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image69.png)
 
-![image-20220607114517652](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image70.png)
+![image-20220607114517652](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image70.png)
 
 #### 7.5.3 JDK8配置方案2：配置JAVA_HOME+path（推荐）
 
@@ -781,41 +781,41 @@ Framework 6和Spring Boot 3计划在2022年第四季度实现总体可用性的�
 
 （1）打开桌面上的计算机，进入后在左侧找到`计算机`，单击鼠标`右键`，选择`属性`，如图所示：
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image63.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image63.png)
 
 （2）选择`高级系统设置`，如图所示：
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image64.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image64.png)
 
 （3）在`高级`选项卡，单击`环境变量`，如图所示：
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image65.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image65.png)
 
 （4）在`系统变量`中，单击`新建` ，创建新的环境变量，如图所示：
 
-![image-20220310225245208](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image71.png)
+![image-20220310225245208](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image71.png)
 
 （5）变量名输入`JAVA_HOME`，变量值输入
 `D:\develop_tools\jdk\jdk1.8.0_271` ，单击`确定`，如图所示：
 
-![image-20220607114800372](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image72.png)
+![image-20220607114800372](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image72.png)
 
 （6）选中`Path` 环境变量，`双击`或者`点击编辑` ，如图所示：
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image66.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image66.png)
 
 （7）在变量值的最前面，键入`%JAVA_HOME%\bin`。如图所示：
 
-![image-20220607114953758](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image73.png)
+![image-20220607114953758](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image73.png)
 
 > 注意：强烈建议将%JAVA_HOME%\\bin声明在path环境变量中所有变量的最前面！
 
 （8）环境变量配置完成，**重启**DOS命令行，在任意目录下输入`javac`
 或`java`命令或`java -version`，运行成功。
 
-![image-20220607114432286](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image69.png)
+![image-20220607114432286](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image69.png)
 
-![image-20220607114517652](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image70.png)
+![image-20220607114517652](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image70.png)
 
 > 我想说：
 >
@@ -823,21 +823,21 @@ Framework 6和Spring Boot 3计划在2022年第四季度实现总体可用性的�
 
 **小结如下：**
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image74.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image74.png)
 
 #### 7.5.4 JDK17配置方案：自动配置
 
 不管大家有没有提前安装JDK8或其它版本JDK，在我们安装完JDK17之后，理应按JDK8的方式配置path环境变量。但是，我们发现在安装完JDK17以后，配置环境变量之前，执行CMD指令：
 
-![image-20220607115700870](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image75.png)
+![image-20220607115700870](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image75.png)
 
 竟然成功了！而且是17.0.2版本。因为JDK17在安装之后，自动进行了环境变量的配置。如下：
 
-![image-20220607115840388](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image76.png)
+![image-20220607115840388](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image76.png)
 
-这里建议，将JDK17安装的路径，设置为JAVA*HOME，并将\`%JAVA*HOME%\\bin\`上移到首位。![image-20221110142710972](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image77.png)
+这里建议，将JDK17安装的路径，设置为JAVA*HOME，并将\`%JAVA*HOME%\\bin\`上移到首位。![image-20221110142710972](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image77.png)
 
-![image-20221110142734279](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image78.png)
+![image-20221110142734279](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image78.png)
 
 > 思考：如果你仍然希望在JDK8下开发Java程序？如何做呢？
 
@@ -856,14 +856,14 @@ Java程序开发三步骤：**编写**、**编译**、**运行**。
 
 -   通过 java.exe 命令对生成的 class 文件进行**运行**
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image79.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image79.png)
 
 ### 8.2 编写
 
 （1）在`D:\JavaSE\chapter01`
 目录下新建文本文件，完整的文件名修改为`HelloWorld.java`，其中文件名为`HelloWorld`，后缀名必须为`.java`。
 
-![image-20220801010222222](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image80.png)
+![image-20220801010222222](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image80.png)
 
 （2）用记事本或editplus等文本编辑器打开（虽然记事本也可以，但是没有关键字颜色标识，不利于初学者学习）
 
@@ -879,11 +879,11 @@ Java程序开发三步骤：**编写**、**编译**、**运行**。
 
 -   友情提示2：
 
-![image-20220310230618659](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image81.png)
+![image-20220310230618659](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image81.png)
 
 或
 
-![image-20220521173215013](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image82.png)
+![image-20220521173215013](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image82.png)
 
 第一个`HelloWord`
 源程序就编写完成了，但是这个文件是程序员编写的，JVM是看不懂的，也就不能运行，因此我们必须将编写好的`Java``源文件`
@@ -895,7 +895,7 @@ Java程序开发三步骤：**编写**、**编译**、**运行**。
 
 使用文件资源管理器打开`D:\JavaSE\chapter01`目录，然后在地址栏输入cmd。
 
-![image-20220801010435144](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image83.png)
+![image-20220801010435144](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image83.png)
 
 命令：
 
@@ -905,7 +905,7 @@ Java程序开发三步骤：**编写**、**编译**、**运行**。
 
     javac HelloWorld.java
 
-![image-20220801010840640](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image84.png)
+![image-20220801010840640](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image84.png)
 
 编译成功后，命令行没有任何提示。打开`D:\JavaSE\chapter01`目录，发现产生
 
@@ -935,7 +935,7 @@ Java程序开发三步骤：**编写**、**编译**、**运行**。
 >
 > java HelloChina.class
 
-![image-20220801011104381](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image85.png)
+![image-20220801011104381](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image85.png)
 
 ## 9. Java开发工具
 
@@ -943,13 +943,13 @@ Java程序开发三步骤：**编写**、**编译**、**运行**。
 
 > **级别一：文本开发工具**
 
-![image-20220513185907022](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image86.png)
+![image-20220513185907022](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image86.png)
 
 > **级别二：集成开发环境**（Integrated Development Environment，IDE）
 >
 > 把代码编写，编译，执行，调试等多种功能综合到一起的开发工具。
 
-![image-20220513190655773](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image87.png)
+![image-20220513190655773](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image87.png)
 
 ### 9.2 如何选择
 
@@ -983,7 +983,7 @@ Java程序开发三步骤：**编写**、**编译**、**运行**。
 
 举例1：
 
-![image-20220310231657692](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image88.png)
+![image-20220310231657692](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image88.png)
 
 -   源文件名不存在或者写错
 
@@ -993,7 +993,7 @@ Java程序开发三步骤：**编写**、**编译**、**运行**。
 
 举例2：
 
-![image-20220310231717893](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image89.png)
+![image-20220310231717893](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image89.png)
 
 -   类文件名写错，尤其文件名与类名不一致时，要小心
 
@@ -1003,13 +1003,13 @@ Java程序开发三步骤：**编写**、**编译**、**运行**。
 
 举例1：
 
-![image-20220310231746581](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image90.png)
+![image-20220310231746581](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image90.png)
 
 声明为public的类应与文件名一致，否知编译失败。
 
 举例2：
 
-![image-20220310231815405](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image91.png)
+![image-20220310231815405](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image91.png)
 
 编译失败，注意错误出现的行数，再到源代码中指定位置改错
 
@@ -1017,17 +1017,17 @@ Java程序开发三步骤：**编写**、**编译**、**运行**。
 
 当cmd命令行窗口的字符编码与.java源文件的字符编码不一致，如何解决？
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image92.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image92.png)
 
 解决方案一：
 
 -   在Notepad++等编辑器中，修改源文件的字符编码：
 
-![1557881271819](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image93.png)
+![1557881271819](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image93.png)
 
 -   在EditPlus中可以将Java源文件另存为ANSI编码方式（中文操作系统下即为GBK字符集）
 
-![1658810752424](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image94.png)
+![1658810752424](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image94.png)
 
 解决方案二：
 
@@ -1116,7 +1116,7 @@ Java程序的入口是main方法
 
 ## 12. 注释(comment)
 
-![image-20220610113151774](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image95.png)
+![image-20220610113151774](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image95.png)
 
 > **什么是注释？**
 
@@ -1138,7 +1138,7 @@ Java程序的入口是main方法
 ```{=html}
 <!-- -->
 ```
--   ![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image96.GIF)
+-   ![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image96.GIF)
 
 ```{=html}
 <!-- -->
@@ -1225,7 +1225,7 @@ Java程序的入口是main方法
 ```
 -   javadoc -d mydoc -author -version HelloWorld.java
 
-![image-20220310232527578](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image97.png)
+![image-20220310232527578](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image97.png)
 
 案例：
 
@@ -1259,7 +1259,7 @@ Java程序的入口是main方法
 
 -   Java API文档，即为JDK使用说明书、帮助文档。类似于：
 
-![新华字典](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image98.jpeg)
+![新华字典](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image98.jpeg)
 
 新华字典
 
@@ -1285,11 +1285,11 @@ Java确实是从C语言和C++语言继承了许多成份，甚至可以将Java�
     (`J`VM ，Java `V`irtual `M`achine)
     即可。由JVM来负责Java程序在该系统中的运行。
 
-![JVM的跨平台性](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image99.png)
+![JVM的跨平台性](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image99.png)
 
 JVM的跨平台性
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image100.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image100.png)
 
 > **面向对象性：**
 
@@ -1326,18 +1326,18 @@ JVM的跨平台性
 **JVM**（`J`ava `V`irtual `M`achine
 ，Java虚拟机）：是一个虚拟的计算机，是Java程序的运行环境。JVM具有指令集并使用不同的存储区域，负责执行指令，管理数据、内存、寄存器。
 
-![image-20220310165805739](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image101.png)
+![image-20220310165805739](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image101.png)
 
 #### 14.2.1 功能1：实现Java程序的跨平台性
 
 我们编写的Java代码，都运行在**JVM**
 之上。正是因为有了JVM，才使得Java程序具备了跨平台性。
 
-![image-20220513191856727](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image102.png)
+![image-20220513191856727](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image102.png)
 
 使用JVM前后对比：
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image103.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image103.png)
 
 #### 14.2.2 功能2：自动内存管理(内存分配、内存回收)
 
@@ -1355,7 +1355,7 @@ JVM的跨平台性
 
 **案例1：个人信息输出**
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image104.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image104.png)
 
     class Exercise1{
     	public static void main(String[] args){
@@ -1370,7 +1370,7 @@ JVM的跨平台性
 
 结合\\n(换行)，\\t(制表符)，空格等在控制台打印出如下图所示的效果。
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image105.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image105.png)
 
 方式一：
 
@@ -1487,7 +1487,7 @@ JVM的跨平台性
 
 ## 本章专题与脉络
 
-![第1阶段：Java基本语法-第02章](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image106.png)
+![第1阶段：Java基本语法-第02章](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image106.png)
 
 第1阶段：Java基本语法-第02章
 
@@ -1503,7 +1503,7 @@ class、public 、 static 、 void 等，这些单词已经被Java定义好了�
 > 官方地址：
 > https://docs.oracle.com/javase/tutorial/java/nutsandbolts/\_keywords.html
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image107.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image107.png)
 
 > 说明：
 
@@ -1511,9 +1511,9 @@ class、public 、 static 、 void 等，这些单词已经被Java定义好了�
 
 2.  `true`，`false`，`null`不在其中，它们看起来像关键字，其实是字面量，表示特殊的布尔值和空值。
 
-![image-20220310234557454](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image108.png)
+![image-20220310234557454](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image108.png)
 
-![image-20220801143635356](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image109.png)
+![image-20220801143635356](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image109.png)
 
 ## 2. 标识符( identifier)
 
@@ -1554,11 +1554,11 @@ Java中变量、方法、类等要素命名时使用的字符序列，称为标�
 
 ### 3.1 为什么需要变量
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image110.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image110.png)
 
 一花一世界，如果把一个程序看做一个世界或一个社会的话，那么变量就是程序世界的花花草草、万事万物。即，**变量是程序中不可或缺的组成单位，最基本的存储单元**。
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image111.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image111.png)
 
 ### 3.2 初识变量
 
@@ -1570,7 +1570,7 @@ Java中变量、方法、类等要素命名时使用的字符序列，称为标�
 
     -   Java中变量声明的格式：`数据类型`` ``变量名`` = ``变量值`
 
-![image-20220311000744867](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image112.png)
+![image-20220311000744867](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image112.png)
 
 -   变量的作用：用于在内存中保存数据。
 
@@ -1596,7 +1596,7 @@ Java中变量的数据类型分为两大类：
 -   **引用数据类型**：包括`数组`、
     `类`、`接口`、`枚举`、`注解`、`记录`。
 
-> ![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image113.png)
+> ![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image113.png)
 
 ### 3.4 变量的使用
 
@@ -1664,17 +1664,17 @@ Java中变量的数据类型分为两大类：
 
 内存结构如图：
 
-![image-20220514152216148](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image114.png)
+![image-20220514152216148](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image114.png)
 
 ## 4. 基本数据类型介绍
 
 ### 4.1 整数类型：byte、short、int、long
 
-![image-20220520111756274](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image115.png)
+![image-20220520111756274](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image115.png)
 
 > Java各整数类型有固定的表数范围和字段长度，不受具体操作系统的影响，以保证Java程序的可移植性。
 
-![image-20220311001553945](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image116.png)
+![image-20220311001553945](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image116.png)
 
 -   定义long类型的变量，赋值时需要以\"`l`\"或\"`L`\"作为后缀。
 
@@ -1707,7 +1707,7 @@ Java中变量的数据类型分为两大类：
 > 与整数类型类似，Java
 > 浮点类型也有固定的表数范围和字段长度，不受具体操作系统的影响。
 
-![image-20220311001749699](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image117.png)
+![image-20220311001749699](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image117.png)
 
 > 浮点型常量有两种表示形式：
 
@@ -1880,11 +1880,11 @@ Java中变量的数据类型分为两大类：
 **规则：将取值范围小（或容量小）的类型自动提升为取值范围大（或容量大）的类型
 。**
 
-![image-20220523162200891](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image118.png)
+![image-20220523162200891](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image118.png)
 
 基本数据类型的转换规则如图所示：
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image119.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image119.png)
 
 （1）当把存储范围小的值（常量值、变量的值、表达式计算的结果值）赋值给了存储范围大的变量时
 
@@ -1930,7 +1930,7 @@ Java中变量的数据类型分为两大类：
 想要赋值成功，只有通过`强制类型转换`，将`double` 类型强制转换成`int`
 类型才能赋值。
 
-![image-20220523162407722](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image120.png)
+![image-20220523162407722](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image120.png)
 
 **规则：将取值范围大（或容量大）的类型强制转换成取值范围小（或容量小）的类型。**
 
@@ -2082,7 +2082,7 @@ Java中变量的数据类型分为两大类：
 
 计算机世界中只有二进制，所以计算机中存储和运算的`所有数据`都要转为`二进制`。包括数字、字符、图片、声音、视频等。
 
-![010101](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image121.webp)
+![010101](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image121.webp)
 
 010101
 
@@ -2163,17 +2163,17 @@ Java中变量的数据类型分为两大类：
 二进制广泛应用于我们生活的方方面面。比如，广泛使用的摩尔斯电码（Morse
 Code），它由两种基本信号组成：短促的点信号"`·`"，读"`滴`"；保持一定时间的长信号"`—`"，读"`嗒`"。然后，组成了26个字母，从而拼写出相应的单词。
 
-![image-20220520105721126](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image122.png)
+![image-20220520105721126](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image122.png)
 
 记忆技巧：
 
-![morsecode](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image123.webp)
+![morsecode](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image123.webp)
 
 morsecode
 
 我们偶尔会看到的：SOS，即为：
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image124.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image124.png)
 
 ### 6.4 二进制转十进制
 
@@ -2201,7 +2201,7 @@ morsecode
 
 针对于byte数据举例来说：
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image125.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image125.png)
 
 -   例如：byte类型（1个字节，8位）
 
@@ -2240,25 +2240,25 @@ morsecode
 
 十进制转二进制：`除``2``取余的逆`
 
-![image-20220312000042595](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image126.png)
+![image-20220312000042595](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image126.png)
 
 ### 6.6 二进制与八进制、十六进制间的转换
 
 **二进制转八进制**
 
-![image-20220312000233863](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image127.png)
+![image-20220312000233863](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image127.png)
 
 **二进制转十六进制**
 
-![image-20220312000251113](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image128.png)
+![image-20220312000251113](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image128.png)
 
 **八进制、十六进制转二进制**
 
-![image-20220312000341297](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image129.png)
+![image-20220312000341297](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image129.png)
 
 ### 6.7 各进制间的转换
 
-![image-20220312000143438](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image130.png)
+![image-20220312000143438](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image130.png)
 
 **练习：**
 
@@ -2314,7 +2314,7 @@ morsecode
 
 #### 7.1.1 基本语法
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image131.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image131.png)
 
 举例1：加减乘除模
 
@@ -2685,7 +2685,7 @@ morsecode
 
 ### 7.3 比较(关系)运算符
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image132.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image132.png)
 
 -   比较运算符的结果都是boolean型，也就是要么是true，要么是false。
 
@@ -2738,7 +2738,7 @@ morsecode
 
 #### 7.4.1 基本语法
 
-![image-20220312001943403](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image133.png)
+![image-20220312001943403](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image133.png)
 
 > 逻辑运算符，操作的都是boolean类型的变量或常量，而且运算得结果也是boolean类型的值。
 >
@@ -2911,9 +2911,9 @@ morsecode
 
 #### 7.5.1 基本语法
 
-![image-20220313174721111](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image134.png)
+![image-20220313174721111](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image134.png)
 
-![image-20220312002506339](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image135.png)
+![image-20220312002506339](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image135.png)
 
 > 位运算符的运算过程都是基于二进制的补码运算
 
@@ -2925,11 +2925,11 @@ morsecode
 
     3<<4  类似于  3*2的4次幂 => 3*16 => 48
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image136.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image136.png)
 
     -3<<4  类似于  -3*2的4次幂 => -3*16 => -48
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image137.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image137.png)
 
 **（2）右移：\>\>**
 
@@ -2939,11 +2939,11 @@ morsecode
 
     69>>4  类似于  69/2的4次 = 69/16 =4
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image138.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image138.png)
 
     -69>>4  类似于  -69/2的4次 = -69/16 = -5
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image139.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image139.png)
 
 **（3）无符号右移：\>\>\>**
 
@@ -2951,11 +2951,11 @@ morsecode
 
     69>>>4  类似于  69/2的4次 = 69/16 =4
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image140.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image140.png)
 
     -69>>>4   结果：268435451
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image141.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image141.png)
 
 **（4）按位与：&**
 
@@ -2974,11 +2974,11 @@ morsecode
 ```
     9 & 7 = 1
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image142.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image142.png)
 
     -9 & 7 = 7
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image143.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image143.png)
 
 **（5）按位或：\|**
 
@@ -2997,11 +2997,11 @@ morsecode
 ```
     9 | 7  //结果： 15
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image144.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image144.png)
 
     -9 | 7 //结果： -9
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image145.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image145.png)
 
 **（6）按位异或：\^**
 
@@ -3020,11 +3020,11 @@ morsecode
 ```
     9 ^ 7  //结果为14
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image146.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image146.png)
 
     -9 ^ 7 //结果为-16
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image147.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image147.png)
 
 **（7）按位取反：\~**
 
@@ -3039,21 +3039,21 @@ morsecode
 ```
     ~9  //结果：-10
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image148.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image148.png)
 
     ~-9  //结果：8
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image149.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image149.png)
 
 #### 7.5.2 举例
 
 **举例1：**
 
-![snipaste_20220312_002549](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image150.jpeg)
+![snipaste_20220312_002549](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image150.jpeg)
 
 **举例2：体会 m = k \^ n = (m \^ n) \^ n**
 
-![image-20220312002736157](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image151.png)
+![image-20220312002736157](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image151.png)
 
 #### 7.5.3 案例
 
@@ -3102,7 +3102,7 @@ morsecode
 
 > 说明：条件表达式是boolean类型的结果，根据boolean的值选择表达式1或表达式2
 >
-> ![image-20220312002841945](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image152.png)
+> ![image-20220312002841945](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image152.png)
 >
 > 如果运算后的结果赋给新的变量，要求表达式1和表达式2为同种或兼容的类型
 
@@ -3266,7 +3266,7 @@ morsecode
 >
 > 缺点：不能表示所有字符。
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image153.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image153.png)
 
 ### 8.3 ISO-8859-1字符集
 
@@ -3334,11 +3334,11 @@ Unicode符号范围 \| UTF-8编码方式
 
     0001 0000-0010 FFFF | 11110xxx 10xxxxxx 10xxxxxx 10xxxxxx
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image154.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image154.png)
 
 ### 8.7 小结
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image155.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image155.png)
 
 > 注意：在中文操作系统上，ANSI（美国国家标准学会、AMERICAN NATIONAL
 > STANDARDS INSTITUTE:
@@ -3348,7 +3348,7 @@ Unicode符号范围 \| UTF-8编码方式
 
 ## 本章专题与脉络
 
-![第1阶段：Java基本语法-第03章](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image156.png)
+![第1阶段：Java基本语法-第03章](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image156.png)
 
 第1阶段：Java基本语法-第03章
 
@@ -3377,7 +3377,7 @@ Unicode符号范围 \| UTF-8编码方式
 
 > 生活中、工业生产中流程控制举例
 
-![洗衣流程](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image157.webp)
+![洗衣流程](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image157.webp)
 
 洗衣流程
 
@@ -3385,7 +3385,7 @@ Unicode符号范围 \| UTF-8编码方式
 
 顺序结构就是程序`从上到下逐行`地执行。表达式语句都是顺序执行的。并且上一行对某个变量的修改对下一行会产生影响。
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image158.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image158.png)
 
     public class StatementTest{
     	public static void main(String[] args){
@@ -3441,7 +3441,7 @@ Java中定义变量时采用合法的`前向引用`。如：
 
 6.  如果是false就不执行语句块
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image159.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image159.png)
 
 **结构2：双分支条件判断：if\...else**
 
@@ -3461,7 +3461,7 @@ Java中定义变量时采用合法的`前向引用`。如：
 
 9.  如果是false就执行语句块2
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image160.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image160.png)
 
 **结构3：多分支条件判断：if\...else if\...else**
 
@@ -3497,7 +3497,7 @@ Java中定义变量时采用合法的`前向引用`。如：
 
 n\. 如果没有任何关系表达式为true，就执行语句块n+1，然后结束当前多分支。
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image161.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image161.png)
 
 #### 2.1.2 应用举例
 
@@ -3570,9 +3570,9 @@ n\. 如果没有任何关系表达式为true，就执行语句块n+1，然后结
         }
     }
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image162.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image162.png)
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image163.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image163.png)
 
 > 当条件表达式之间是"`互斥`"关系时（即彼此没有交集），条件判断语句及执行语句间顺序无所谓。
 >
@@ -3810,7 +3810,7 @@ big，如果第一个整数small大于第二个整数big，就交换。输出显
 
 **执行流程图：**
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image164.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image164.png)
 
 **执行过程：**
 
@@ -4438,7 +4438,7 @@ big，如果第一个整数small大于第二个整数big，就交换。输出显
 
     提示：2022年：虎   2022 % 12 == 6 
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image165.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image165.png)
 
 
     public class SwitchCaseExer4 {
@@ -4500,7 +4500,7 @@ big，如果第一个整数small大于第二个整数big，就交换。输出显
     提示：随机数  Math.random()产生 [0,1)范围内的小数
          如何获取[a,b]范围内的随机整数呢？(int)(Math.random() * (b - a + 1)) + a
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image166.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image166.png)
 
     import java.util.Scanner;
 
@@ -4600,7 +4600,7 @@ big，如果第一个整数small大于第二个整数big，就交换。输出显
 
 **图示：**
 
-![image-20220315013023236](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image167.png)
+![image-20220315013023236](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image167.png)
 
 **说明：**
 
@@ -4799,7 +4799,7 @@ big，如果第一个整数small大于第二个整数big，就交换。输出显
 
 编写程序从1循环到150，并在每行打印一个值，另外在每个3的倍数行上打印出"foo",在每个5的倍数行上打印"biz",在每个7的倍数行上打印输出"baz"。
 
-![image-20220315013722962](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image168.png)
+![image-20220315013722962](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image168.png)
 
     public class ForExer3 {
 
@@ -4838,7 +4838,7 @@ big，如果第一个整数small大于第二个整数big，就交换。输出显
 
 **图示：**
 
-![image-20220315013023236](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image167.png)
+![image-20220315013023236](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image167.png)
 
 **说明：**
 
@@ -5003,7 +5003,7 @@ big，如果第一个整数small大于第二个整数big，就交换。输出显
 
 **图示：**
 
-![image-20220512165558698](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image169.png)
+![image-20220512165558698](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image169.png)
 
 **说明：**
 
@@ -5202,7 +5202,7 @@ big，如果第一个整数small大于第二个整数big，就交换。输出显
 
 ### 3.5 \"无限\"循环
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image170.jpeg)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image170.jpeg)
 
 #### 3.5.1 基本语法
 
@@ -5438,7 +5438,7 @@ big，如果第一个整数small大于第二个整数big，就交换。输出显
 
 **案例5：九九乘法表**
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image171.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image171.png)
 
     public class ForForTest5 {
         public static void main(String[] args) {
@@ -5891,15 +5891,15 @@ big，如果第一个整数small大于第二个整数big，就交换。输出显
 
 **本章专题与脉络**
 
-![第1阶段：Java基本语法-第04章](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image172.png)
+![第1阶段：Java基本语法-第04章](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image172.png)
 
 第1阶段：Java基本语法-第04章
 
 **【Why IDEA ?】**
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image173.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image173.png)
 
-![2022-10-18_11-00-29](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image174.jpeg)
+![2022-10-18_11-00-29](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image174.jpeg)
 
 > 【注】JetBrains官方说明：
 >
@@ -5919,7 +5919,7 @@ big，如果第一个整数small大于第二个整数big，就交换。输出显
 IDEA，是 JetBrains
 (https://www.jetbrains.com/)公司的产品，该公司成立于2000年，总部位于捷克的布拉格，致力于为开发者打造最高效智能的开发工具。
 
-![1576217376761](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image175.png)
+![1576217376761](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image175.png)
 
 公司旗下还有其它产品，比如：
 
@@ -5944,7 +5944,7 @@ IDEA，是 JetBrains
 用于开发 Android的Android Studio，也是Google 基于 IDEA
 社区版进行迭代的。
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image176.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image176.png)
 
 ### 1.2 IntelliJ IDEA 介绍
 
@@ -5959,7 +5959,7 @@ IntelliJ IDEA 在 2015 年的官网上这样介绍自己：
 > Groovy,with all the latest modern technologies and frameworks
 > available out of thebox.
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image177.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image177.png)
 
 ### 1.3 IDEA的主要优势：(vs Eclipse)
 
@@ -5967,7 +5967,7 @@ IntelliJ IDEA 在 2015 年的官网上这样介绍自己：
 
 ① 强大的整合能力。比如：Git、Maven、Spring等
 
-![1576218068631](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image178.png)
+![1576218068631](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image178.png)
 
 ②
 开箱即用的体验（集成版本控制系统、多语言支持的框架随时可用，无需额外安装插件）
@@ -5976,13 +5976,13 @@ IntelliJ IDEA 在 2015 年的官网上这样介绍自己：
 
 ① 高度智能（快速的智能代码补全、实时代码分析、可靠的重构工具）
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image179.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image179.png)
 
 ② 提示功能的快速、便捷、范围广
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image180.jpeg)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image180.jpeg)
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image181.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image181.png)
 
 ③ 好用的快捷键和代码模板
 
@@ -5996,7 +5996,7 @@ IntelliJ IDEA 在 2015 年的官网上这样介绍自己：
 >
 > IDEA的大版本每年迭代一次，大版本下的小版本（如：2022.x）迭代时间不固定，一般每年3个小版本。
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image182.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image182.png)
 
 两个不同版本的详细对比，可以参照官网：
 https://www.jetbrains.com/idea/features/editions*comparison*matrix.html
@@ -6010,25 +6010,25 @@ https://www.jetbrains.com/help/idea/meet-intellij-idea.html
 
 这里以卸载2022.1.2版本为例说明。在【控制面板】找到【卸载程序】
 
-![image-20221019120032582](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image183.png)
+![image-20221019120032582](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image183.png)
 
 右键点击或左键双击IntelliJ IDEA 2022.1.2进行卸载：
 
-![image-20221019121258294](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image184.png)
+![image-20221019121258294](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image184.png)
 
 如果需要保留下述数据，就不要打√。如果想彻底删除IDEA所有数据，那就打上√。
 
-![image-20221019122135368](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image185.png)
+![image-20221019122135368](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image185.png)
 
-![image-20221019122323575](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image186.png)
+![image-20221019122323575](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image186.png)
 
-![image-20221019122349195](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image187.png)
+![image-20221019122349195](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image187.png)
 
-软件卸载完以后，还需要删除其![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image188.png)它几个位置的残留：![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image189.png)
+软件卸载完以后，还需要删除其![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image188.png)它几个位置的残留：![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image189.png)
 
 ### 2.2 安装前的准备
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image190.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image190.png)
 
 -   64 位 Microsoft Windows 11、10、8
 
@@ -6046,13 +6046,13 @@ MyEclipse，想通过 IntelliJ IDEA
 
 ### 2.3 安装过程
 
-1、下载完安装包，双击直接安装![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image191.png "fig:")
+1、下载完安装包，双击直接安装![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image191.png "fig:")
 
-2、欢迎安装![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image192.png)
+2、欢迎安装![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image192.png)
 
 3、是否删除电脑上低版本的IDEA（如果有，可以选择忽略）
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image193.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image193.png)
 
 -   如果电脑上有低版本的IDEA，可以选择删除或保留。
 
@@ -6060,39 +6060,39 @@ MyEclipse，想通过 IntelliJ IDEA
 
 4、选择安装目录
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image194.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image194.png)
 
-选择安装目录，目录中要避免中文和空格![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image195.png)
+选择安装目录，目录中要避免中文和空格![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image195.png)
 
-5、创建桌面快捷图标等![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image196.png)
+5、创建桌面快捷图标等![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image196.png)
 
 确认是否与.java、.groovy、.kt 格式文件进行关联。这里建议不关联。
 
-6、在【开始】菜单新建一个文件夹（这里需要确认文件夹的名称），来管理IDEA的相关内容。![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image197.png)
+6、在【开始】菜单新建一个文件夹（这里需要确认文件夹的名称），来管理IDEA的相关内容。![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image197.png)
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image198.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image198.png)
 
 7、完成安装
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image199.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image199.png)
 
-重启以后，单击登录：![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image200.png "fig:")
+重启以后，单击登录：![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image200.png "fig:")
 
 ### 2.4 注册
 
 首先，需要通过用户协议：
 
-![image-20221019170223226](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image201.png)
+![image-20221019170223226](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image201.png)
 
 是否同意发送用户数据（特性、使用的插件、硬件与软件配置等），建议选择：不发送。
 
-![image-20221019170301256](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image202.png)
+![image-20221019170301256](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image202.png)
 
 接着，会提示我们进行注册。
 
 -   选择1：试用30天。在IDEA2022.1.2版本中，需要先登录，才能开启试用。
 
-![image-20221019170638164](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image203.png)
+![image-20221019170638164](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image203.png)
 
 -   
 
@@ -6101,11 +6101,11 @@ MyEclipse，想通过 IntelliJ IDEA
 ```
 -   选择2：付费购买旗舰版
 
-> ![image-20221019170740875](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image204.png)
+> ![image-20221019170740875](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image204.png)
 
 -   
 
-> ![image-20221019170820975](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image205.png)
+> ![image-20221019170820975](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image205.png)
 
 -   选择3：（推荐）
 
@@ -6122,15 +6122,15 @@ MyEclipse，想通过 IntelliJ IDEA
 打开`C:\Users\songhk\AppData\Roaming\JetBrains\IntelliJIdea2022.1\idea64.exe.vmoptions`
 这个文件。
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image206.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image206.png)
 
 内容如下所示：
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image207.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image207.png)
 
 删除红框的数据以后，再登录即可正常进入。
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image208.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image208.png)
 
 原因：之前使用过的比如2021.2.2版本，pojie了。新版IEDA太智能了，把现有的启运参数也都复制过去了。又因为最新的IDEA，不兼容pojie程序-javaagent:D:\\develop_tools\\IDEA\\IntelliJ
 IDEA
@@ -6142,17 +6142,17 @@ IDEA
 
 选择\"New Project\"：
 
-![image-20221019174051967](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image209.png)
+![image-20221019174051967](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image209.png)
 
 指名工程名、使用的JDK版本等信息。如下所示：
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image210.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image210.png)
 
 接着创建Java类：
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image211.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image211.png)
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image212.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image212.png)
 
 ### 3.2 编写代码
 
@@ -6164,9 +6164,9 @@ IDEA
 
 ### 3.3 运行
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image213.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image213.png)
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image214.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image214.png)
 
 ## 4. JDK相关设置
 
@@ -6174,9 +6174,9 @@ IDEA
 
 `File-->Project Structure...-->Platform Settings -->SDKs`
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image215.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image215.png)
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image216.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image216.png)
 
 > 注1：SDKs全称是Software Development Kit
 > ，这里一定是选择JDK的安装根目录，不是JRE的目录。
@@ -6187,7 +6187,7 @@ IDEA
 
 `File-->Project Structure...-->Project Settings -->Project`
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image217.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image217.png)
 
 ## 5. 详细设置
 
@@ -6195,32 +6195,32 @@ IDEA
 
 1、显示工具栏
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image218.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image218.png)
 
 2、选择详细配置菜单或按钮
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image219.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image219.png)
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image220.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image220.png)
 
 ### 5.2 系统设置
 
 #### 1、默认启动项目配置
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image221.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image221.png)
 
 启动IDEA时，默认自动打开上次开发的项目？还是自己选择？
 
 如果去掉Reopen projects on
 startup前面的对勾，每次启动IDEA就会出现如下界面：
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image222.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image222.png)
 
 #### 2、取消自动更新
 
 Settings\--\>Appearance & Behavior-\>System Settings -\> Updates
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image223.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image223.png)
 
 默认都打√了，建议检查IDE更新的√去掉，检查插件更新的√选上。
 
@@ -6228,38 +6228,38 @@ Settings\--\>Appearance & Behavior-\>System Settings -\> Updates
 
 #### 1、选择主题
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image224.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image224.png)
 
 #### 2、设置菜单和窗口字体和大小
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image225.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image225.png)
 
 #### 3、设置IDEA背景图
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image226.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image226.png)
 
-选择一张![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image227.png)合适的图片作为背景，即可。
+选择一张![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image227.png)合适的图片作为背景，即可。
 
 ### 5.4 设置编辑器主题样式
 
 #### 1、编辑器主题
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image228.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image228.png)
 
 #### 2、字体大小
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image229.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image229.png)
 
 更详细的字体与颜色如下：
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image230.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image230.png)
 
 > 温馨提示：如果选择某个font字体，中文乱码，可以在fallback
 > font（备选字体）中选择一个支持中文的字体。
 
 #### 3、注释的字体颜色
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image231.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image231.png)
 
 > Block comment：修改多行注释的字体颜色
 >
@@ -6269,11 +6269,11 @@ Settings\--\>Appearance & Behavior-\>System Settings -\> Updates
 
 ### 5.5 显示行号与方法分隔符
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image232.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image232.png)
 
 ### 5.6 代码智能提示功能
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image233.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image233.png)
 
 IntelliJ IDEA 的代码提示和补充功能有一个特性：`区分大小写`。
 如果想不区分大小写的话，就把这个对勾去掉。`建议去掉勾选`。
@@ -6282,7 +6282,7 @@ IntelliJ IDEA 的代码提示和补充功能有一个特性：`区分大小写`�
 
 > 默认需要自己手动导包，Alt+Enter快捷键
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image234.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image234.png)
 
 > **自动导包设置：**
 
@@ -6292,22 +6292,22 @@ IntelliJ IDEA 的代码提示和补充功能有一个特性：`区分大小写`�
 -   优化动态导入的包：Optimize imports on the
     fly，该设置只对当前项目有效；
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image235.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image235.png)
 
 ### 5.8 设置项目文件编码（一定要改）
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image236.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image236.png)
 
 说明： Transparent native-to-ascii
 conversion主要用于转换ascii，显式原生内容。一般都要勾选。
 
 ### 5.9 设置控制台的字符编码
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image237.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image237.png)
 
 ### 5.10 修改类头的文档注释信息
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image238.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image238.png)
 
 比如：
 
@@ -6338,11 +6338,11 @@ conversion主要用于转换ascii，显式原生内容。一般都要勾选。
 
 `Settings-->Build,Execution,Deployment-->Compiler`
 
-![1655109415450](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image239.png)
+![1655109415450](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image239.png)
 
 ### 5.12 设置为省电模式 (可忽略)
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image240.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image240.png)
 
 IntelliJ IDEA 有一种叫做`省电模式`的状态，开启这种模式之后 IntelliJ IDEA
 会`关掉代码检查`和`代码提示`等功能。所以一般也可认为这是一种`阅读模式`，如果你在开发过程中遇到突然代码文件不能进行检查和提示，可以来看看这里是否有开启该功能。
@@ -6351,22 +6351,22 @@ IntelliJ IDEA 有一种叫做`省电模式`的状态，开启这种模式之后 
 
 因为我们按shift切换中英文输入方式，经常被按到，总是弹出搜索框，太麻烦了。可以取消它。
 
-![1659191272699](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image241.png)
+![1659191272699](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image241.png)
 
 **方式1：适用于IDEA 2022.1.2版本**
 
 在2022.1版本中，采用如下方式消双击shift出现搜索框：搜索double即可，勾选Disable
 double modifier key shortcuts，禁用这个选项。
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image242.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image242.png)
 
 **方式2：适用于IDEA 2022.1.2之前版本**
 
 双击shift 或 ctrl + shift + a，打开如下搜索窗口：
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image243.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image243.png)
 
-选择registry\...，找到\"ide.suppress.double.click.handler\"，把复选框打上勾就可以取消双击shift出现搜索框了。![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image244.png)
+选择registry\...，找到\"ide.suppress.double.click.handler\"，把复选框打上勾就可以取消双击shift出现搜索框了。![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image244.png)
 
 ## 6. 工程与模块管理
 
@@ -6390,7 +6390,7 @@ double modifier key shortcuts，禁用这个选项。
 
 在 IntelliJ IDEA 中，提出了Project和Module这两个概念。
 
-![image-20220523014358169](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image245.png)
+![image-20220523014358169](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image245.png)
 
 在 IntelliJ IDEA
 中Project是`最顶级的结构单元`，然后就是Module。目前，主流的大型项目结构基本都是多Module的结构，这类项目一般是`按功能划分`的，比如：user-core-module、user-facade-module和user-hessian-module等等，模块之间彼此可以`相互依赖`，有着不可分割的业务关系。因此，对于一个Project来说：
@@ -6419,55 +6419,55 @@ double modifier key shortcuts，禁用这个选项。
 
 （1）选择创建模块
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image246.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image246.png)
 
 （2）选择模块类型：这里选择创建Java模块，给模块命名，确定存放位置
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image247.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image247.png)
 
 （4）模块声明在工程下面
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image248.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image248.png)
 
 ### 6.5 删除模块
 
 （1）移除模块
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image249.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image249.png)
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image250.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image250.png)
 
 （2）彻底删除模块
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image251.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image251.png)
 
 ### 6.6 导入老师的模块
 
 （1）将老师的模块`teacher_chapter04`整个的复制到自己IDEA项目的路径下
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image252.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image252.png)
 
 接着打开自己IDEA的项目，会在项目目录下看到拷贝过来的module，只不过不是以模块的方式呈现。
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image253.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image253.png)
 
 （2）查看Project Structure，选择import module
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image254.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image254.png)
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image255.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image255.png)
 
 （3）选择要导入的module：
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image256.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image256.png)
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image257.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image257.png)
 
 （4）接着可以一路Next下去，最后选择Overwrite
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image258.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image258.png)
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image259.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image259.png)
 
 最后点击OK即可了。
 
@@ -6477,27 +6477,27 @@ double modifier key shortcuts，禁用这个选项。
 
 有些同学想要把上课练习代码和作业代码分开两个IDEA项目工程。
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image260.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image260.png)
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image261.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image261.png)
 
 #### 2、新建一个IDEA项目
 
 注意：第一次需要新建，之后直接打开项目工程即可
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image262.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image262.png)
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image263.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image263.png)
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image264.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image264.png)
 
 #### 3、打开两个IDEA项目
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image265.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image265.png)
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image266.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image266.png)
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image267.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image267.png)
 
 ### 6.8 导入前几章非IDEA工程代码
 
@@ -6505,13 +6505,13 @@ double modifier key shortcuts，禁用这个选项。
 
 将相应章节的源文件粘贴到module的src下。
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image268.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image268.png)
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image269.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image269.png)
 
 打开其中各个源文件，会发现有乱码。比如：
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image270.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image270.png)
 
 **2、设置编码**
 
@@ -6519,21 +6519,21 @@ double modifier key shortcuts，禁用这个选项。
 
 可以单独把这两个模块设置为GBK编码的。
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image271.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image271.png)
 
 改为GBK，确认即可。如图：
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image272.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image272.png)
 
 ## 7. 代码模板的使用
 
 ### 7.1 查看Postfix Completion模板(后缀补全)
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image273.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image273.png)
 
 ### 7.2 查看Live Templates模板(实时模板)
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image274.jpeg)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image274.jpeg)
 
 ### 7.3 常用代码模板
 
@@ -6601,9 +6601,9 @@ double modifier key shortcuts，禁用这个选项。
 
 #### 7.4.1 自定义后缀补全模板
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image275.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image275.png)
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image276.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image276.png)
 
 #### 7.4.2 自定义Live Templates
 
@@ -6611,19 +6611,19 @@ double modifier key shortcuts，禁用这个选项。
 
 ①在Live Templates中增加模板
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image277.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image277.png)
 
 ②先定义一个模板的组，这样方便管理所有自定义的代码模板
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image278.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image278.png)
 
 ③在模板组里新建模板
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image279.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image279.png)
 
 ④定义模板（以输出语句为例）
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image280.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image280.png)
 
 > Abbreviation：模板的缩略名称
 >
@@ -6633,7 +6633,7 @@ double modifier key shortcuts，禁用这个选项。
 >
 > 模板应用范围。比如点击Define。选择如下：应用在java代码中。
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image281.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image281.png)
 
 **其它模板1：单元测试模板：**
 
@@ -6642,7 +6642,7 @@ double modifier key shortcuts，禁用这个选项。
         $var2$
     }
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image282.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image282.png)
 
 **其它模板2：创建多线程**
 
@@ -6652,7 +6652,7 @@ double modifier key shortcuts，禁用这个选项。
         }
     };
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image283.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image283.png)
 
 **其它模板3：冒泡排序**
 
@@ -6666,7 +6666,7 @@ double modifier key shortcuts，禁用这个选项。
         }
     }
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image284.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image284.png)
 
 ## 8. 快捷键的使用
 
@@ -6676,21 +6676,21 @@ double modifier key shortcuts，禁用这个选项。
 
 #### 1、已知快捷键操作名，未知快捷键
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image285.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image285.png)
 
 #### 2、已知快捷键，不知道对应的操作名
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image286.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image286.png)
 
 ### 8.3 自定义快捷键
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image287.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image287.png)
 
 ### 8.4 使用其它平台快捷键
 
 苹果电脑或者是用惯Eclipse快捷的，可以选择其他快捷键插件。
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image288.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image288.png)
 
 ## 9. IDEA断点调试(Debug)
 
@@ -6724,42 +6724,42 @@ Debug(调试)程序步骤如下：
 
 在源代码文件中，在想要设置断点的代码行的前面的标记行处，单击鼠标左键就可以设置断点，在相同位置再次单击即可取消断点。
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image289.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image289.png)
 
 #### 2、启动调试
 
 IDEA提供多种方式来启动程序(Launch)的调试，分别是通过菜单(Run --\>
-Debug)、图标("绿色臭虫"![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image290.png "fig:")等等![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image291.png)**3、单步调试工具介绍**
+Debug)、图标("绿色臭虫"![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image290.png "fig:")等等![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image291.png)**3、单步调试工具介绍**
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image292.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image292.png)
 
 或
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image293.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image293.png)
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image294.png "fig:")：Step
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image294.png "fig:")：Step
 Over（F8）：进入下一步，如果当前行断点是调用一个方法，则不进入当前方法体内
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image295.png "fig:")：Step
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image295.png "fig:")：Step
 Into（F7）：进入下一步，如果当前行断点是调用一个自定义方法，则进入该方法体内
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image296.png "fig:")：Force Step Into（Alt +Shift +
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image296.png "fig:")：Force Step Into（Alt +Shift +
 F7）：进入下一步，如果当前行断点是调用一个核心类库方法，则进入该方法体内
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image297.png "fig:")：Step Out（Shift + F8）：跳出当前方法体
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image297.png "fig:")：Step Out（Shift + F8）：跳出当前方法体
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image298.png "fig:")：Run to Cursor（Alt +
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image298.png "fig:")：Run to Cursor（Alt +
 F9）：直接跳到光标处继续调试
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image299.png "fig:")：Resume
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image299.png "fig:")：Resume
 Program（F9）：恢复程序运行，但如果该断点下面代码还有断点则停在下一个断点上
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image300.png "fig:")：Stop（Ctrl + F2）：结束调试
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image300.png "fig:")：Stop（Ctrl + F2）：结束调试
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image301.png "fig:")：View Breakpoints（Ctrl + Shift +
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image301.png "fig:")：View Breakpoints（Ctrl + Shift +
 F8）：查看所有断点
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image302.png "fig:")：Mute
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image302.png "fig:")：Mute
 Breakpoints：使得当前代码后面所有的断点失效， 一下执行到底
 
 > 说明：在Debug过程中，可以动态的下断点。
@@ -6808,7 +6808,7 @@ Breakpoints：使得当前代码后面所有的断点失效， 一下执行到�
 
 -   也可以设置在方法退出时，断点也被唤醒
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image303.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image303.png)
 
 -   在多态的场景下，在父类或接口的方法上打断点，会自动调入到子类或实现类的方法
 
@@ -6874,7 +6874,7 @@ Breakpoints：使得当前代码后面所有的断点失效， 一下执行到�
 
 -   在类的属性声明上打断点，默认对属性的修改操作进行监控
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image304.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image304.png)
 
     package com.atguigu.debug;
 
@@ -6958,7 +6958,7 @@ Breakpoints：使得当前代码后面所有的断点失效， 一下执行到�
 
 针对上述代码，在满足arr\[i\] % 3 == 0的条件下，执行断点。
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image305.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image305.png)
 
 #### 9.3.5 异常断点（暂略）
 
@@ -6988,7 +6988,7 @@ Breakpoints：使得当前代码后面所有的断点失效， 一下执行到�
     }
     通过下图的方式，对指定的异常进行监控：
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image306.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image306.png)
 
 #### 9.3.6 线程调试（暂略）
 
@@ -7018,7 +7018,7 @@ Breakpoints：使得当前代码后面所有的断点失效， 一下执行到�
 
     }
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image307.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image307.png)
 
 #### 9.3.7 强制结束
 
@@ -7044,7 +7044,7 @@ Breakpoints：使得当前代码后面所有的断点失效， 一下执行到�
         }
     }
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image308.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image308.png)
 
 ### 9.4 自定义调试数据视图（暂略）
 
@@ -7067,9 +7067,9 @@ Breakpoints：使得当前代码后面所有的断点失效， 一下执行到�
     }
     设置如下：
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image309.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image309.png)
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image310.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image310.png)
 
 ### 9.5 常见问题
 
@@ -7082,7 +7082,7 @@ Stepping
 
 把Do not step into the classess中的`java.*`、`javax.*` 取消勾选即可。
 
-![image-20220516200427750](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image311.png)
+![image-20220516200427750](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image311.png)
 
 小结：
 
@@ -7094,7 +7094,7 @@ Stepping
 
 ### 推荐1：Alibaba Java Coding Guidelines
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image312.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image312.png)
 
 阿里巴巴Java编码规范检查插件，检测代码是否存在问题，以及是否符合规范。
 
@@ -7102,7 +7102,7 @@ Stepping
 
 ### 推荐2：jclasslib bytecode viewer
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image313.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image313.png)
 
 可视化的字节码查看器。
 
@@ -7117,7 +7117,7 @@ Stepping
 
 18. 选择上述菜单项后 IDEA 中会弹出 jclasslib 工具窗口。
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image314.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image314.png)
 
 英文设置：
 
@@ -7127,7 +7127,7 @@ Stepping
 
 ### 推荐3：Translation
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image315.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image315.png)
 
 注册翻译服务（有道智云、百度翻译开放平台、阿里云机器翻译）帐号，开通翻译服务并获取其应用ID和密钥
 绑定应用ID和密钥：偏好设置（设置） \> 工具 \> 翻译 \> 常规 \> 翻译引擎
@@ -7139,79 +7139,79 @@ Stepping
 
 ### 推荐4：GenerateAllSetter
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image316.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image316.png)
 
 实际开发中还有一个非常常见的场景： 我们创建一个对象后，想依次调用 Setter
 函数对属性赋值，如果属性较多很容易遗漏或者重复。
 
-![image-20221023230812560](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image317.png)
+![image-20221023230812560](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image317.png)
 
 可以使用这 GenerateAllSetter 提供的功能，快速生成对象的所有 Setter
 函数（可填充默认值），然后自己再跟进实际需求设置属性值。
 
 ### 插件5：Rainbow Brackets
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image318.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image318.png)
 
 给括号添加彩虹色，使开发者通过颜色区分括号嵌套层级，便于阅读
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image319.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image319.png)
 
 ### 推荐6：CodeGlance Pro
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image320.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image320.png)
 
 在编辑器右侧生成代码小地图，可以拖拽小地图光标快速定位代码，阅读行数很多的代码文件时非常实用。
 
-![image-20221023231842846](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image321.png)
+![image-20221023231842846](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image321.png)
 
 ### 推荐7：Statistic
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image322.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image322.png)
 
 代码统计工具。
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image323.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image323.png)
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image324.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image324.png)
 
 ### 推荐8：Presentation Assistant
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image325.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image325.png)
 
 显示快捷键操作的按键
 
 ### 推荐9：Key Promoter X
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image326.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image326.png)
 
 快捷键提示插件。当你执行鼠标操作时，如果该操作可被快捷键代替，会给出提示，帮助你自然形成使用快捷键的习惯，告别死记硬背。
 
 ### 推荐10：JavaDoc
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image327.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image327.png)
 
 按`alt+insert`，执行操作：
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image328.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image328.png)
 
 ### 推荐11： LeetCode Editor
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image329.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image329.png)
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image330.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image330.png)
 
 在 IDEA 里刷力扣算法题
 
 ### 推荐12：GsonFormatPlus
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image331.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image331.png)
 
 根据 json 生成对象。
 
 使用：使用alt + s 或 alt + insert调取。
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image332.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image332.png)
 
 举例：
 
@@ -7228,13 +7228,13 @@ Stepping
 
 ### 插件13：Material Theme UI
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image333.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image333.png)
 
 对于很多人而言，写代码时略显枯燥的，如果能够安装自己喜欢的主题将为开发工作带来些许乐趣。
 
 IDEA 支持各种主题插件，其中最出名的当属 Material Theme UI。
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image334.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image334.png)
 
 安装后，可以从该插件内置的各种风格个选择自己最喜欢的一种。
 
@@ -7242,7 +7242,7 @@ IDEA 支持各种主题插件，其中最出名的当属 Material Theme UI。
 
 ## 本章专题与脉络
 
-![第1阶段：Java基本语法-第05章](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image335.png)
+![第1阶段：Java基本语法-第05章](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image335.png)
 
 第1阶段：Java基本语法-第05章
 
@@ -7256,7 +7256,7 @@ IDEA 支持各种主题插件，其中最出名的当属 Material Theme UI。
 
 **需求分析2：**
 
-![snipaste_20220317_000101](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image336.jpeg)
+![snipaste_20220317_000101](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image336.jpeg)
 
 容器的概念：
 
@@ -7278,7 +7278,7 @@ IDEA 支持各种主题插件，其中最出名的当属 Material Theme UI。
 
 -   数组的长度
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image337.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image337.png)
 
 **数组的特点：**
 
@@ -7308,7 +7308,7 @@ IDEA 支持各种主题插件，其中最出名的当属 Material Theme UI。
 
 -   二维数组：存储多组数据，相当于二维表，一行代表一组数据，只是这里的二维表每一行长度不要求一样。
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image338.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image338.png)
 
 ## 2. 一维数组的使用
 
@@ -7577,7 +7577,7 @@ Java中数组的下标从\[0\]开始，下标范围是\[0, 数组的长度-1\]�
 
 对于引用数据类型而言，默认初始化值为null（注意与0不同！)
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image339.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image339.png)
 
     public class ArrayTest7 {
         public static void main(String[] args) {
@@ -7615,7 +7615,7 @@ Java中数组的下标从\[0\]开始，下标范围是\[0, 数组的长度-1\]�
 
 为了提高运算效率，就对空间进行了不同区域的划分，因为每一片区域都有特定的处理数据方式和内存管理方式。
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image340.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image340.png)
 
   ------------------------------------------------------------------------------------------------------------------------------------------------------
   区域名称     作用
@@ -7640,7 +7640,7 @@ Java中数组的下标从\[0\]开始，下标范围是\[0, 数组的长度-1\]�
       	System.out.println(arr);//[I@5f150435
     }
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image341.jpeg)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image341.jpeg)
 
 #### 2、数组下标为什么是0开始
 
@@ -7657,7 +7657,7 @@ Java中数组的下标从\[0\]开始，下标范围是\[0, 数组的长度-1\]�
         System.out.println(arr2);
     }
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image342.jpeg)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image342.jpeg)
 
 #### 4、两个变量指向一个一维数组
 
@@ -7680,7 +7680,7 @@ Java中数组的下标从\[0\]开始，下标范围是\[0, 数组的长度-1\]�
         System.out.println(arr[1]);
     }
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image343.jpeg)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image343.jpeg)
 
 ## 4. 一维数组的应用
 
@@ -7735,7 +7735,7 @@ Java中数组的下标从\[0\]开始，下标范围是\[0, 数组的长度-1\]�
 
 提示：先读入学生人数，根据人数创建int数组，存放学生成绩。
 
-![image-20220317004637748](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image344.png)
+![image-20220317004637748](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image344.png)
 
 
     public class ScoreTest1 {
@@ -7791,7 +7791,7 @@ Java中数组的下标从\[0\]开始，下标范围是\[0, 数组的长度-1\]�
 >
 > 如果说可以把一维数组当成几何中的`线性图形`，那么二维数组就相当于是`一个表格`，像Excel中的表格、围棋棋盘一样。
 
--   ![image-20220317004810263](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image345.png)
+-   ![image-20220317004810263](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image345.png)
 
 > **应用举例1：**
 
@@ -7819,15 +7819,15 @@ Java中数组的下标从\[0\]开始，下标范围是\[0, 数组的长度-1\]�
 
 > **应用举例3：**
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image346.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image346.png)
 
 蓝框的几个元素，可以使用一维数组来存储。但现在发现每个元素下还有下拉框，其内部还有元素，那就需要使用二维数组来存储：
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image347.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image347.png)
 
 > **使用说明**
 
--   ![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image348.png)
+-   ![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image348.png)
 
 > 对于二维数组的理解，可以看成是一维数组array1又作为另一个一维数组array2的元素而存在。
 >
@@ -8114,7 +8114,7 @@ Java中数组的下标从\[0\]开始，下标范围是\[0, 数组的长度-1\]�
         {5,5,5,5,5}
     };
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image349.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image349.png)
 
     //1、声明二维数组，并确定行数和列数
     int[][] arr = new int[4][5];
@@ -8126,7 +8126,7 @@ Java中数组的下标从\[0\]开始，下标范围是\[0, 数组的长度-1\]�
         }
     }
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image350.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image350.png)
 
     //1、声明一个二维数组，并且确定行数
     //因为每一行的列数不同，这里无法直接确定列数
@@ -8150,7 +8150,7 @@ Java中数组的下标从\[0\]开始，下标范围是\[0, 数组的长度-1\]�
         }
     }
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image351.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image351.png)
 
 ### 5.6 应用举例
 
@@ -8158,7 +8158,7 @@ Java中数组的下标从\[0\]开始，下标范围是\[0, 数组的长度-1\]�
 
 提示：使用for的嵌套循环即可。
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image352.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image352.png)
 
 **案例2：**声明：int\[\] x,y\[\];
 在给x,y变量赋值以后，以下选项允许通过编译的是：
@@ -8187,7 +8187,7 @@ Java中数组的下标从\[0\]开始，下标范围是\[0, 数组的长度-1\]�
 
 -   yanghui[i][j] = yanghui[i-1][j-1] + yanghui[i-1][j];
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image353.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image353.png)
 
 
     public class YangHuiTest {
@@ -8278,7 +8278,7 @@ Java中数组的下标从\[0\]开始，下标范围是\[0, 数组的长度-1\]�
 
 **举例4：**求数组元素的最大值
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image354.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image354.png)
 
     public class TestArrayMax {
         public static void main(String[] args) {
@@ -8446,9 +8446,9 @@ array2 = array1;
 
 > **思考：**array1和array2是什么关系？
 >
-> **拓展：**修改题目，实现array2对array1数组的复制![snipaste_20220317_225346](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image355.jpeg "fig:")
+> **拓展：**修改题目，实现array2对array1数组的复制![snipaste_20220317_225346](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image355.jpeg "fig:")
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image356.jpeg)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image356.jpeg)
 
 **举例3：**一个数组，让数组的每个元素去除第一个元素，得到的商作为被除数所在位置的新值。
 
@@ -8527,7 +8527,7 @@ array2 = array1;
 
 遍历扑克牌，效果如图所示：
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image357.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image357.png)
 
 提示：使用两个字符串数组，分别保存花色和点数，再用一个字符串数组保存最后的扑克牌。
 String\[\] hua = {\"黑桃\",\"红桃\",\"梅花\",\"方片\"}; String\[\] dian
@@ -8693,7 +8693,7 @@ String\[\] hua = {\"黑桃\",\"红桃\",\"梅花\",\"方片\"}; String\[\] dian
 
 **实现思想：**数组对称位置的元素互换。
 
-![image-20221117195931777](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image358.png)
+![image-20221117195931777](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image358.png)
 
     public class TestArrayReverse1 {
         public static void main(String[] args) {
@@ -8731,7 +8731,7 @@ String\[\] hua = {\"黑桃\",\"红桃\",\"梅花\",\"方片\"}; String\[\] dian
 
 或
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image359.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image359.png)
 
     public class TestArrayReverse2 {
         public static void main(String[] args) {
@@ -8854,11 +8854,11 @@ arr={1,2,3,4,5,6,7}。现需删除数组中索引为4的元素。
 
 举例：
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image360.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image360.png)
 
 实现步骤：
 
-![image-20220623210601915](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image361.png)
+![image-20220623210601915](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image361.png)
 
     //二分法查找：要求此数组必须是有序的。
     int[] arr3 = new int[]{-99,-54,-2,0,2,33,43,256,999};
@@ -8911,7 +8911,7 @@ arr={1,2,3,4,5,6,7}。现需删除数组中索引为4的元素。
     ```
     -   `稳定性`：若两个记录A和B的关键字值相等，但排序后A、B的先后次序保持不变，则称这种排序算法是稳定的。
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image362.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image362.png)
 
 -   
 
@@ -8927,7 +8927,7 @@ arr={1,2,3,4,5,6,7}。现需删除数组中索引为4的元素。
 
 数组的排序算法很多，实现方式各不相同，时间复杂度、空间复杂度、稳定性也各不相同：
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image363.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image363.png)
 
 常见时间复杂度所消耗的时间从小到大排序：
 
@@ -8936,11 +8936,11 @@ arr={1,2,3,4,5,6,7}。现需删除数组中索引为4的元素。
 
 注意，经常将以2为底n的对数简写成logn。
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image364.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image364.png)
 
 #### 6.6.3 冒泡排序（Bubble Sort）
 
-![image-20220516094637228](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image365.png)
+![image-20220516094637228](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image365.png)
 
 **排序思想：**
 
@@ -8952,7 +8952,7 @@ arr={1,2,3,4,5,6,7}。现需删除数组中索引为4的元素。
 
 25. 持续每次对越来越少的元素重复上面的步骤，直到没有任何一对数字需要比较为止。
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image366.webp)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image366.webp)
 
 **动态演示：**https://visualgo.net/zh/sorting
 
@@ -9101,17 +9101,17 @@ Sort）由`图灵奖`获得者`Tony Hoare`发明，被列为`20``世纪十大算
 
 图示1：
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image367.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image367.png)
 
 图示2：
 
 第一轮操作：
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image368.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image368.png)
 
 第二轮操作：
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image369.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image369.png)
 
 #### 6.6.5 内部排序性能比较与选择
 
@@ -9236,7 +9236,7 @@ java.util.Arrays类即为操作数组的工具类，包含了用来操作数组�
 `ArrayIndexOutOfBoundsException`
 数组越界异常。在开发中，数组的越界异常是**不能出现**的，一旦出现了，就必须要修改我们编写的代码。
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image370.jpeg)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image370.jpeg)
 
 ### 8.2 空指针异常
 
@@ -9255,11 +9255,11 @@ java.util.Arrays类即为操作数组的工具类，包含了用来操作数组�
 因为此时数组的每一行还未分配具体存储元素的空间，此时arr\[0\]是null，此时访问arr\[0\]\[0\]会抛出`NullPointerException`
 空指针异常。
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image371.jpeg)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image371.jpeg)
 
 **空指针异常在内存图中的表现**
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image372.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image372.png)
 
 **小结：空指针异常情况**
 
@@ -9284,7 +9284,7 @@ java.util.Arrays类即为操作数组的工具类，包含了用来操作数组�
 
 ## 本章专题与脉络
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image373.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image373.png)
 
 **学习面向对象内容的三条主线**
 
@@ -9337,7 +9337,7 @@ java.util.Arrays类即为操作数组的工具类，包含了用来操作数组�
 面向过程思想思考问题时，我们首先思考"`怎么按步骤实现？`"并将步骤对应成方法，一步一步，最终完成。
 这个适合`简单任务`，不需要`过多协作`的情况。针对如何开车，可以列出步骤：
 
-![image-20220520154055429](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image374.png)
+![image-20220520154055429](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image374.png)
 
 面向过程适合简单、不需要协作的事务，重点关注如何执行。
 
@@ -9347,11 +9347,11 @@ java.util.Arrays类即为操作数组的工具类，包含了用来操作数组�
 
 用面向对象思想思考"如何设计车"：
 
-![a49bd1fc8152291f0c5b43ee3322672d](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image375.png)
+![a49bd1fc8152291f0c5b43ee3322672d](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image375.png)
 
 自然地，我们就会从"车由什么组成"开始思考。发现，车由如下结构组成：
 
-![image-20220520155357634](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image376.png)
+![image-20220520155357634](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image376.png)
 
 我们找轮胎厂完成制造轮胎的步骤，发动机厂完成制造发动机的步骤，\...；这样，大家可以同时进行车的制造，最终进行组装，大大提高了效率。但是，具体到轮胎厂的一个流水线操作，仍然是有步骤的，还是离不开面向过程思维！
 
@@ -9362,7 +9362,7 @@ java.util.Arrays类即为操作数组的工具类，包含了用来操作数组�
 
 **类比举例1：**
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image377.jpeg)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image377.jpeg)
 
 > 当需求单一，或者简单时，我们一步步去操作没问题，并且效率也挺高。
 >
@@ -9403,11 +9403,11 @@ java.util.Arrays类即为操作数组的工具类，包含了用来操作数组�
 
 **练习：**抽象出下面系统中的"类"及其关系
 
-![image-20220319180839009](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image378.png)
+![image-20220319180839009](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image378.png)
 
 ### 1.3 如何掌握这种思想？
 
-![image-20220319180301856](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image379.png)
+![image-20220319180301856](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image379.png)
 
 ## 2. Java语言的基本元素：类和对象 
 
@@ -9415,7 +9415,7 @@ java.util.Arrays类即为操作数组的工具类，包含了用来操作数组�
 
 人认识世界，其实就是面向对象的。比如，我们认识一下美人鱼（都没见过）
 
-![image-20220520162643547](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image380.png)
+![image-20220520162643547](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image380.png)
 
 经过"仔细学习"，发现美人鱼通常具备一些特征：
 
@@ -9439,13 +9439,13 @@ java.util.Arrays类即为操作数组的工具类，包含了用来操作数组�
 
 **对象**：实际存在的该类事物的`每个个体`，是`具体的`，因而也称为`实例``(instance)`。
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image381.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image381.png)
 
 可以理解为：`类`` => ``抽象概念的人`；`对象`` => ``实实在在的某个人`
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image382.jpeg)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image382.jpeg)
 
-![image-20220503101940126](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image383.png)
+![image-20220503101940126](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image383.png)
 
 **3、类与对象的关系错误理解**
 
@@ -9454,7 +9454,7 @@ java.util.Arrays类即为操作数组的工具类，包含了用来操作数组�
     曰：“何哉？”
     曰：“马者，所以命形也。白者，所以命色也。命色者，非命形也，故曰白马非马。”
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image384.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image384.png)
 
 ### 2.3 类的成员概述
 
@@ -9464,7 +9464,7 @@ java.util.Arrays类即为操作数组的工具类，包含了用来操作数组�
 
 现实世界的生物体，大到鲸鱼，小到蚂蚁，都是由最基本的`细胞`构成的。同理，Java代码世界是由诸多个不同功能的`类`构成的。
 
--   ![image-20220319211527249](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image385.png)
+-   ![image-20220319211527249](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image385.png)
 
 现实生物世界中的细胞又是由什么构成的呢？细胞核、细胞质、...
 
@@ -9478,11 +9478,11 @@ Java中用类class来描述事物也是如此。类，是一组相关`属性`和
 
 -   **(成员)方法 \<=\> 函数 \<=\> Method**
 
-![20220319_211611](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image386.jpeg)
+![20220319_211611](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image386.jpeg)
 
 举例：
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image387.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image387.png)
 
 ### 2.4 面向对象完成功能的三步骤（重要）
 
@@ -9533,7 +9533,7 @@ Java中用类class来描述事物也是如此。类，是一组相关`属性`和
 
 #### 步骤2：对象的创建
 
-![image-20220319213201568](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image388.png)
+![image-20220319213201568](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image388.png)
 
 创建对象，使用关键字：**new**
 
@@ -9590,7 +9590,7 @@ Java中用类class来描述事物也是如此。类，是一组相关`属性`和
         }
     }
 
-图示理解：![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image389.png "fig:")
+图示理解：![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image389.png "fig:")
 
 举例2：针对前面步骤1的举例2：类的实例化（创建类的对象）
 
@@ -9631,7 +9631,7 @@ HotSpot
 Java虚拟机的架构图如下。其中我们主要关心的是运行时数据区部分（Runtime
 Data Area）。
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image340.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image340.png)
 
 其中：
 
@@ -9669,7 +9669,7 @@ Data Area）。
 
 内存解析图：
 
-![image-20220319215723183](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image390.png)
+![image-20220319215723183](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image390.png)
 
 > 说明：
 >
@@ -9700,7 +9700,7 @@ Data Area）。
 
 直接打印对象名和数组名都是显示"类型@对象的hashCode值\"，所以说**类、数组都是引用数据类型，引用数据类型的变量中存储的是对象的地址，或者说指向堆中对象的首地址。**
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image391.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image391.png)
 
 ### 3.3 练习
 
@@ -9772,9 +9772,9 @@ Data Area）。
 
 在方法体内部等位置声明的变量称为局部变量。
 
-![image-20220511101608038](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image392.png)
+![image-20220511101608038](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image392.png)
 
-![image-20220319230744617](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image393.png)
+![image-20220319230744617](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image393.png)
 
 > 其中，static可以将成员变量分为两大类，静态变量和非静态变量。其中静态变量又称为类变量，非静态变量又称为实例变量或者属性。接下来先学习实例变量。
 
@@ -9816,7 +9816,7 @@ Data Area）。
 
 当一个对象被创建时，会对其中各种类型的成员变量自动进行初始化赋值。
 
-![image-20220319231821747](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image394.png)
+![image-20220319231821747](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image394.png)
 
 **4、举例**
 
@@ -9845,7 +9845,7 @@ Data Area）。
 
 ### 5.1 方法的引入
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image396.jpeg)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image396.jpeg)
 
 《街霸》游戏中，每次人物出拳、出脚或跳跃等动作都需要编写50-80行的代码，在每次出拳、出脚或跳跃的地方都需要重复地编写这50-80行代码，这样程序会变得`很臃肿`，可读性也非常差。为了解决代码重复编写的问题，可以将出拳、出脚或跳跃的代码提取出来放在一个{}中，并为这段代码起个名字，这样在每次的出拳、出脚或跳跃的地方通过这个名字来调用这个{}的代码就可以了。
 
@@ -9944,11 +9944,11 @@ return语句后面就不能再写其他代码了，否则会报错：Unreachable
 
 补充：方法的分类：按照是否有形参及返回值
 
-![image-20220320000047155](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image397.png)
+![image-20220320000047155](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image397.png)
 
 **2、类比举例**
 
-![image-20220503102323689](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image398.png)
+![image-20220503102323689](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image398.png)
 
 **3、代码示例：**
 
@@ -10136,13 +10136,13 @@ return在方法中的作用：
 
 内存分析：
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image399.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image399.png)
 
 ### 5.8 练习
 
 **练习1：**创建一个Person类，其定义如下：
 
-![image-20220320001337145](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image400.png)
+![image-20220320001337145](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image400.png)
 
 要求：
 
@@ -10369,7 +10369,7 @@ return在方法中的作用：
 
 内存解析：
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image401.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image401.png)
 
 2.  **注意点**
 
@@ -10430,7 +10430,7 @@ getInfo()返回圆对象的详细信息（如：长、宽、面积、周长等�
 
 内存解析：
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image402.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image402.png)
 
 ## 7. 再谈方法
 
@@ -10730,7 +10730,7 @@ Java里方法的参数传递方式只有一种：`值传递`。
 
 内存解析：
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image403.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image403.png)
 
 **2、形参是引用数据类型**
 
@@ -10762,7 +10762,7 @@ Java里方法的参数传递方式只有一种：`值传递`。
 
 内存解析：
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image404.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image404.png)
 
 #### 7.3.4 练习
 
@@ -10865,11 +10865,11 @@ Java里方法的参数传递方式只有一种：`值传递`。
 
 内存解析：
 
-![20220320_233145](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image405.jpeg)
+![20220320_233145](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image405.jpeg)
 
 练习4：`貌似是`考查方法的参数传递
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image406.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image406.png)
 
     	//法一：
         public static void method(int a, int b) {
@@ -10909,13 +10909,13 @@ void printAreas(Circle c, int
 time)，在printAreas方法中打印输出1到time之间的每个整数半径值，以及对应的面积。例如，times为5，则输出半径1，2，3，4，5，以及对应的圆面积。
 （3）在main方法中调用printAreas()方法，调用完毕后输出当前半径值。程序运行结果如图所示。
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image407.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image407.png)
 
 ### 7.4 递归(recursion)方法
 
 举例1：
 
-![image-20220521160246138](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image408.png)
+![image-20220521160246138](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image408.png)
 
 举例2：
 
@@ -10996,7 +10996,7 @@ time)，在printAreas方法中打印输出1到time之间的每个整数半径值
 
 代码执行图解：
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image409.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image409.png)
 
 举例2：递归方法计算n!
 
@@ -11008,7 +11008,7 @@ time)，在printAreas方法中打印输出1到time之间的每个整数半径值
     	}
     }
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image410.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image410.png)
 
 举例3：已知有一个数列：f(0) = 1，f(1) = 4，f(n+2)=2\*f(n+1) +
 f(n)，其中n是大于0的整数，求f(10)的值。
@@ -11088,7 +11088,7 @@ f(n) = f(n-2) + f(n-1);
 
 > 宋老师，我今天去百度面试，遇到一个一个双重递归调用的问题，我琢磨了一下，完全不知道为什么。打断点了，也还是没看懂为什么程序会那样走。您有空可以看一下，求指教。
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image411.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image411.png)
 
     	private int count = 0;
 
@@ -11105,7 +11105,7 @@ f(n) = f(n-2) + f(n-1);
 
 剖析：
 
-![image-20220320235229941](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image412.png)
+![image-20220320235229941](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image412.png)
 
 > 最后说两句：
 
@@ -11164,7 +11164,7 @@ package，称为包，用于指明该文件中定义的类、接口等结构所�
 
 举例1：某航运软件系统包括：一组域对象、GUI和reports子系统
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image413.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image413.png)
 
 **举例2：MVC设计模式**
 
@@ -11188,7 +11188,7 @@ MVC设计模式将整个程序分为三个层次：`视图模型``(Viewer)``层`
      >数据库操作类 model.dao
      >数据库      model.db
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image414.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image414.png)
 
 #### 8.1.4 JDK中主要的包介绍
 
@@ -11289,9 +11289,9 @@ toolkits）的多个类，这些类被用来构建和管理应用程序的图形
 
     -   成员变量、成员方法、构造器、成员内部类：public、protected、缺省、private
 
-![image-20220321222327616](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image415.png)
+![image-20220321222327616](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image415.png)
 
-![image-20220617164042390](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image416.png)
+![image-20220617164042390](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image416.png)
 
 ### 9.4 封装性的体现
 
@@ -11517,7 +11517,7 @@ toolkits）的多个类，这些类被用来构建和管理应用程序的图形
 
 用setAge()设置人的合法年龄(0\~130)，用getAge()返回人的年龄。在PersonTest类中实例化Person类的对象b，调用setAge()和getAge()方法，体会Java的封装性。
 
-![image-20220321223633916](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image417.png)
+![image-20220321223633916](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image417.png)
 
 练习2：
 
@@ -11605,7 +11605,7 @@ new对象，并在new对象的时候为实例变量赋值。
 
 > 当我们没有显式的声明类中的构造器时，系统会默认提供一个无参的构造器并且该构造器的修饰符默认与类的修饰符相同
 
--   ![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image418.png)
+-   ![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image418.png)
 
 > 当我们显式的定义类的构造器以后，系统就不再提供默认的无参的构造器了。
 >
@@ -11642,13 +11642,13 @@ major;
 
 包含的方法：访问器方法（getter和setter方法），取款方法withdraw()，存款方法deposit()。
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image419.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image419.png)
 
 **提示：**在提款方法withdraw中，需要判断用户余额是否能够满足提款数额的要求，如果不能，应给出提示。
 
 1.  创建Customer类。
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image420.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image420.png)
 
 2\. 声明三个私有对象属性：firstName、lastName和account。 b.
 声明一个公有构造器，这个构造器带有两个代表对象属性的参数（f和l） c.
@@ -11757,15 +11757,15 @@ Language，统一建模语言），用来描述`软件模型`和`架构`的图�
 
     -   斜体表示抽象方法或类。
 
-![image-20220321232230831](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image421.png)
+![image-20220321232230831](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image421.png)
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image422.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image422.png)
 
 # 第07章_面向对象编程(进阶)
 
 ## 本章专题与脉络
 
-![第2阶段：Java面向对象编程-第07章](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image423.png)
+![第2阶段：Java面向对象编程-第07章](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image423.png)
 
 第2阶段：Java面向对象编程-第07章
 
@@ -11787,7 +11787,7 @@ this可以调用的结构：成员变量、方法和构造器
 
 在实例方法或构造器中，如果使用当前类的成员变量或成员方法可以在其前面添加this，增强程序的可读性。不过，通常我们都习惯省略this。
 
-但是，当形参与成员变量同名时，如果在方法内或构造器内需要使用成员变量，必须添加this来表明该变量是类的成员变量。即：我们可以用this来区分`成员变量`和`局部变量`。比如：![image-20220503102947013](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image424.png)
+但是，当形参与成员变量同名时，如果在方法内或构造器内需要使用成员变量，必须添加this来表明该变量是类的成员变量。即：我们可以用this来区分`成员变量`和`局部变量`。比如：![image-20220503102947013](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image424.png)
 
 另外，使用this访问属性和方法时，如果在本类中未找到，会从父类中查找。这
 
@@ -11928,21 +11928,21 @@ this(实参列表)：调用本类的有参构造器
 
 **练习1：**添加必要的构造器，综合应用构造器的重载，this关键字。
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image425.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image425.png)
 
 **练习2：**
 
-（1）按照如下的UML类图，创建相应的类，提供必要的结构：![image-20220323211412409](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image426.png)
+（1）按照如下的UML类图，创建相应的类，提供必要的结构：![image-20220323211412409](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image426.png)
 
 在提款方法withdraw()中，需要判断用户余额是否能够满足提款数额的要求，如果不能，应给出提示。deposit()方法表示存款。
 
 （2）按照如下的UML类图，创建相应的类，提供必要的结构
 
-![image-20220323211454372](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image427.png)
+![image-20220323211454372](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image427.png)
 
 （3）按照如下的UML类图，创建相应的类，提供必要的结构
 
-![image-20220323211521808](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image428.png)
+![image-20220323211521808](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image428.png)
 
 addCustomer 方法必须依照参数（姓，名）构造一个新的
 Customer对象，然后把它放到 customer 数组中。还必须把 numberOfCustomer
@@ -11956,7 +11956,7 @@ getCustomer方法返回与给出的index参数相关的客户。
 
 内存解析图：
 
-![image-20220323211653907](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image429.png)
+![image-20220323211653907](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image429.png)
 
 ## 2. 面向对象特征二：继承(Inheritance)
 
@@ -11966,21 +11966,21 @@ getCustomer方法返回与给出的index参数相关的客户。
 
 **财产继承：**
 
-![image-20220323215921441](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image430.png)
+![image-20220323215921441](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image430.png)
 
 **绿化：**前人栽树，后人乘凉
 
-![image-20220520171727778](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image431.png)
+![image-20220520171727778](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image431.png)
 
 "绿水青山，就是金山银山"
 
 **样貌：**
 
--   ![image-20220323220246746](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image432.png)
+-   ![image-20220323220246746](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image432.png)
 
 **继承之外，是不是还可以\"**`进化`**\"：**
 
--   ![image-20220323220537644](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image433.png)
+-   ![image-20220323220537644](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image433.png)
 
 > 继承有延续（下一代延续上一代的基因、财富）、扩展（下一代和上一代又有所不同）的意思。
 
@@ -11990,29 +11990,29 @@ getCustomer方法返回与给出的index参数相关的客户。
 
 为描述和处理**个人**信息，定义类Person：
 
-![image-20220323220923386](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image434.png)
+![image-20220323220923386](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image434.png)
 
 为描述和处理**学生**信息，定义类Student：
 
-![image-20220323221001495](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image435.png)
+![image-20220323221001495](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image435.png)
 
 通过继承，简化Student类的定义：
 
-![image-20220323221050791](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image436.png)
+![image-20220323221050791](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image436.png)
 
 > 说明：Student类继承了父类Person的所有属性和方法，并增加了一个属性school。Person中的属性和方法，Student都可以使用。
 
 **角度二：从下而上**
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image437.jpeg)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image437.jpeg)
 
 多个类中存在相同属性和行为时，将这些内容抽取到单独一个类中，那么多个类中无需再定义这些属性和行为，只需要和抽取出来的类构成`继承关系`。如图所示：
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image438.jpeg)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image438.jpeg)
 
 再举例：
 
-![image-20220323221436571](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image439.png)
+![image-20220323221436571](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image439.png)
 
 #### 2.1.3 继承的好处
 
@@ -12120,13 +12120,13 @@ getCustomer方法返回与给出的index参数相关的客户。
 
 所以继承意味着子类的对象除了看子类的类模板还要看父类的类模板。
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image440.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image440.png)
 
 **2、子类不能直接访问父类中私有的(private)的成员变量和方法**
 
 子类虽会继承父类私有(private)的成员变量，但子类不能对继承的私有成员变量直接进行访问，可通过继承的get/set方法进行访问。如图所示：
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image441.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image441.png)
 
 **3、在Java
 中，继承的关键字用的是"extends"，即子类不是父类的子集，而是对父类的"扩展"**
@@ -12135,7 +12135,7 @@ getCustomer方法返回与给出的index参数相关的客户。
 
 **4、Java支持多层继承(继承体系)**
 
-![image-20220323225441417](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image442.png)
+![image-20220323225441417](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image442.png)
 
     class A{}
     class B extends A{}
@@ -12156,9 +12156,9 @@ getCustomer方法返回与给出的index参数相关的客户。
 
 **6、Java只支持单继承，不支持多重继承**
 
-![image-20220514162507692](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image443.png)
+![image-20220514162507692](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image443.png)
 
-![image-20220523201405061](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image444.png)
+![image-20220523201405061](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image444.png)
 
     public class A{}
     class B extends A{}
@@ -12171,7 +12171,7 @@ getCustomer方法返回与给出的index参数相关的客户。
 
 **练习1：**定义一个学生类Student，它继承自Person类
 
-![image-20220323231804928](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image445.png)
+![image-20220323231804928](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image445.png)
 
 **练习2：**
 
@@ -12195,7 +12195,7 @@ getCustomer方法返回与给出的index参数相关的客户。
 
 **练习3：**根据下图实现类。在CylinderTest类中创建Cylinder类的对象，设置圆柱的底面半径和高，并输出圆柱的体积。
 
-![image-20220323231942361](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image446.png)
+![image-20220323231942361](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image446.png)
 
 ## 3. 方法的重写（override/overwrite）
 
@@ -12359,23 +12359,23 @@ should study and no job."
 
 （1）外部类的权限修饰符如果缺省，本包使用没问题
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image447.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image447.png)
 
 （2）外部类的权限修饰符如果缺省，跨包使用有问题
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image448.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image448.png)
 
 **2、成员的权限修饰符问题**
 
 （1）本包下使用：成员的权限修饰符可以是public、protected、缺省
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image449.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image449.png)
 
 （2）跨包下使用：要求严格
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image450.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image450.png)
 
-3.  跨包使用时，如果类的权限修饰符缺省，成员权限修饰符\>类的权限修饰符也没有意义![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image451.png)
+3.  跨包使用时，如果类的权限修饰符缺省，成员权限修饰符\>类的权限修饰符也没有意义![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image451.png)
 
 ## 5. 关键字：super
 
@@ -12522,7 +12522,7 @@ should study and no job."
 
 在阿里的开发规范等文档中都做出明确说明：
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image452.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image452.png)
 
 #### 5.2.3 子类构造器中调用父类构造器
 
@@ -12655,7 +12655,7 @@ should study and no job."
         }
     }
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image453.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image453.png)
 
 情景举例6：
 
@@ -12680,7 +12680,7 @@ should study and no job."
         }
     }
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image454.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image454.png)
 
 情景举例7：
 
@@ -12777,7 +12777,7 @@ Kids should study and no job."
 
 1、写一个名为Account的类模拟账户。该类的属性和方法如下图所示。该类包括的属性：账号id，余额balance，年利率annualInterestRate；包含的方法：访问器方法（getter和setter方法），返回月利率的方法getMonthlyInterest()，取款方法withdraw()，存款方法deposit()。
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image455.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image455.png)
 
 写一个用户程序测试Account类。在用户程序中，创建一个账号为1122、余额为20000、年利率4.5%的Account对象。使用withdraw方法提款30000元，并打印余额。
 再使用withdraw方法提款2500元，使用deposit方法存款3000元，然后打印余额和月利率。
@@ -12785,7 +12785,7 @@ Kids should study and no job."
 提示：在提款方法withdraw中，需要判断用户余额是否能够满足提款数额的要求，如果不能，应给出提示。
 运行结果如图所示：
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image456.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image456.png)
 
 2、创建Account类的一个子类CheckAccount代表可透支的账户，该账户中定义一个属性overdraft代表可透支限额。在CheckAccount类中重写withdraw方法，其算法如下：
 
@@ -12814,17 +12814,17 @@ Kids should study and no job."
 
 运行结果如下图所示：
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image457.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image457.png)
 
 ## 6. 子类对象实例化全过程
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image458.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image458.png)
 
     Dog dog = new Dog("小花","小红");
 
-![image-20220324003735416](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image459.png)
+![image-20220324003735416](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image459.png)
 
-![image-20220324003813163](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image460.png)
+![image-20220324003813163](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image460.png)
 
 举例：
 
@@ -13112,11 +13112,11 @@ Java引用变量有两个类型：`编译时类型`和`运行时类型`。编译
 
 举例：
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image461.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image461.png)
 
 前提：Person类中定义了welcome()方法，各个子类重写了welcome()。
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image462.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image462.png)
 
 执行：多态的情况下，调用对象的welcome()方法，实际执行的是子类重写的方法。
 
@@ -13165,7 +13165,7 @@ Java引用变量有两个类型：`编译时类型`和`运行时类型`。编译
 
 但是，使用父类变量接收了子类对象之后，我们就`不能调用`子类拥有，而父类没有的方法了。这也是多态给我们带来的一点\"小麻烦\"。所以，想要调用子类特有的方法，必须做类型转换，使得`编译通过`。
 
-![image-20220324235337563](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image463.png)
+![image-20220324235337563](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image463.png)
 
 **向上转型**：当左边的变量的类型（父类） \>
 右边对象/变量的类型（子类），我们就称为向上转型
@@ -13448,7 +13448,7 @@ student" "a student" "a person"
 
 **练习3**：定义三个类，父类GeometricObject代表几何形状，子类Circle代表圆形，MyRectangle代表矩形。定义一个测试类GeometricTest，编写equalsArea方法测试两个对象的面积是否相等（注意方法的参数类型，利用动态绑定技术），编写displayGeometricObject方法显示对象的面积（注意方法的参数类型，利用动态绑定技术）。
 
-![image-20220325000034619](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image464.png)
+![image-20220325000034619](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image464.png)
 
 ## 8. Object 类的使用
 
@@ -13458,7 +13458,7 @@ student" "a student" "a person"
 `java.lang.Object`是类层次结构的根类，即所有其它类的父类。每个类都使用
 `Object` 作为超类。
 
-![image-20220503104750655](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image465.png)
+![image-20220503104750655](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image465.png)
 
 -   Object类型的变量与除Object以外的任意引用数据类型的对象都存在多态引用
 
@@ -13525,7 +13525,7 @@ student" "a student" "a person"
 ```{=html}
 <!-- -->
 ```
--   ![image-20220503104750655](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image466.png)
+-   ![image-20220503104750655](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image466.png)
 
 ```{=html}
 <!-- -->
@@ -13722,9 +13722,9 @@ public boolean equals(Object o)
 
 **练习**：定义两个类，父类GeometricObject代表几何形状，子类Circle代表圆形。
 
-![image-20220325002959156](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image467.png)
+![image-20220325002959156](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image467.png)
 
-![image-20220325002932102](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image468.png)
+![image-20220325002932102](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image468.png)
 
 #### 3、clone()
 
@@ -13885,7 +13885,7 @@ method的存在并不会对其他类调用这些本地方法产生任何影响�
 
 ## 本章专题与脉络
 
-![第2阶段：Java面向对象编程-第08章](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image469.png)
+![第2阶段：Java面向对象编程-第08章](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image469.png)
 
 第2阶段：Java面向对象编程-第08章
 
@@ -13917,7 +13917,7 @@ variable)，它属于类的每一个对象，c1中的radius变化不会影响c2�
 
 当我们编写一个类时，其实就是在描述其对象的属性和行为，而并没有产生实质上的对象，只有通过new关键字才会产出对象，这时系统才会分配内存空间给对象，其方法才可以供外部调用。我们有时候希望无论是否产生了对象或无论产生了多少对象的情况下，`某些特定的数据在内存空间里只有一份`。例如，所有的中国人都有个国家名称，每一个中国人都共享这个国家名称，不必在每一个中国人的实例对象中都单独分配一个用于代表国家名称的变量。
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image470.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image470.png)
 
 此外，在类中声明的实例方法，在类的外面必须要先创建对象，才能调用。但是有些方法的调用者和当前类的对象无关，这样的方法通常被声明为`类方法`，由于不需要创建对象就可以调用类方法，从而简化了方法的调用。
 
@@ -14000,7 +14000,7 @@ variable)，它属于类的每一个对象，c1中的radius变化不会影响c2�
 
 对应的内存结构：（以经典的JDK6内存解析为例，此时静态变量存储在方法区）
 
-![image-20220514183814514](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image471.png)
+![image-20220514183814514](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image471.png)
 
 举例2：
 
@@ -14080,7 +14080,7 @@ variable)，它属于类的每一个对象，c1中的radius变化不会影响c2�
 
 #### 1.3.4 内存解析
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image472.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image472.png)
 
 ### 1.4 静态方法
 
@@ -14173,7 +14173,7 @@ variable)，它属于类的每一个对象，c1中的radius变化不会影响c2�
 
 经典的设计模式共有23种。每个设计模式均是特定环境下特定问题的处理方法。
 
-![image-20220520174508815](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image473.png)
+![image-20220520174508815](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image473.png)
 
 > 简单工厂模式并不是23中经典模式的一种，是其中工厂方法模式的简化版
 >
@@ -14254,7 +14254,7 @@ variable)，它属于类的每一个对象，c1中的radius变化不会影响c2�
 
 举例：
 
-![image-20220325222541203](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image474.png)
+![image-20220325222541203](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image474.png)
 
 **应用场景**
 
@@ -14300,17 +14300,17 @@ variable)，它属于类的每一个对象，c1中的radius变化不会影响c2�
     args[1] = Jerry
     args[2] = Shkstart
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image475.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image475.png)
 
 IDEA工具：
 
 （1）配置运行参数
 
-![image-20211228101828718](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image476.png)
+![image-20211228101828718](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image476.png)
 
-![image-20211228102022216](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image477.png)
+![image-20211228102022216](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image477.png)
 
-（2）运行程序![image-20211228102059327](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image478.png)
+（2）运行程序![image-20211228102059327](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image478.png)
 
 笔试题：
 
@@ -14598,7 +14598,7 @@ IDEA工具：
 
 ### 4.4 小结：实例变量赋值顺序
 
-![image-20220325230208941](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image479.png)
+![image-20220325230208941](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image479.png)
 
 ### 4.5 练习
 
@@ -14871,7 +14871,7 @@ final修饰某个变量（成员变量或局部变量），一旦赋值，它的
 
 随着继承层次中一个个新子类的定义，类变得越来越具体，而父类则更一般，更通用。类的设计应该保证父类和子类能够共享特征。有时将一个父类设计得非常抽象，以至于它没有具体的实例，这样的类叫做抽象类。
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image480.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image480.png)
 
 举例2：
 
@@ -14895,7 +14895,7 @@ final修饰某个变量（成员变量或局部变量），一旦赋值，它的
 
 > 注意：抽象方法没有方法体
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image481.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image481.png)
 
 代码举例：
 
@@ -14947,7 +14947,7 @@ final修饰某个变量（成员变量或局部变量），一旦赋值，它的
 
 ### 6.5 应用举例1
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image482.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image482.png)
 
 在航运公司系统中，Vehicle类需要定义两个方法分别`计算运输工具的燃料效率`和`行驶距离`。
 
@@ -14981,11 +14981,11 @@ final修饰某个变量（成员变量或局部变量），一旦赋值，它的
 
 **类比举例：**英语六级模板
 
-![image-20220503145003315](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image483.png)
+![image-20220503145003315](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image483.png)
 
 制作月饼的模板：
 
-![image-20220517205013997](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image484.png)
+![image-20220517205013997](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image484.png)
 
 举例1：
 
@@ -15090,7 +15090,7 @@ final修饰某个变量（成员变量或局部变量），一旦赋值，它的
 
 有一家软件外包公司，可以外派开发人员，该公司有两个角色：普通开发人员Developer和项目经理Manager。他们的关系如下图：
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image485.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image485.png)
 
 普通开发人员的工作内容是"开发项目"，项目经理的工作内容是"项目管理"。对外的报价是普通开发人员每天500,元，超过60天每天400元。项目经理每天800元，超过60天每天700元。
 
@@ -15168,7 +15168,7 @@ toString()方法输出员工类型信息及员工的name，number,birthday。
 
 其实，不管是电脑上的USB插口，还是其他设备上的USB插口都只是`遵循了``USB``规范`的一种具体设备而已。
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image486.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image486.png)
 
 只要设备遵循USB规范的，那么就可以与电脑互联，并正常通信。至于这个设备、电脑是哪个厂家制造的，内部是如何实现的，我们都无需关心。
 
@@ -15181,11 +15181,11 @@ Java的软件系统会有很多模块组成，那么各个模块之间也应该�
 
 -   例如：电脑都预留了可以插入USB设备的USB接口，USB接口具备基本的数据传输的开启功能和关闭功能。你能不能用USB进行连接，或是否具备USB通信功能，就看你能否遵循USB接口规范
 
-![image-20220517211517846](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image487.png)
+![image-20220517211517846](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image487.png)
 
 -   例如：Java程序是否能够连接使用某种数据库产品，那么要看该数据库产品能否实现Java设计的JDBC规范
 
-![image-20220325235434103](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image488.png)
+![image-20220325235434103](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image488.png)
 
 > 接口的本质是契约、标准、规范，就像我们的法律一样。制定好后大家都要遵守。
 
@@ -15276,7 +15276,7 @@ Java的软件系统会有很多模块组成，那么各个模块之间也应该�
       	// 重写接口中默认方法【可选】
     }
 
-![image-20220514163212312](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image489.png)
+![image-20220514163212312](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image489.png)
 
 注意：
 
@@ -15351,11 +15351,11 @@ Java的软件系统会有很多模块组成，那么各个模块之间也应该�
 
 > 接口中，有多个抽象方法时，实现类必须重写所有抽象方法。**如果抽象方法有重名的，只需要重写一次**。
 
-举例：![image-20220514163311418](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image490.png)
+举例：![image-20220514163311418](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image490.png)
 
-![image-20220325235321778](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image491.png)
+![image-20220325235321778](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image491.png)
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image492.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image492.png)
 
 定义多个接口：
 
@@ -15623,7 +15623,7 @@ Java的软件系统会有很多模块组成，那么各个模块之间也应该�
 
 -   **当一个类同时实现了多个父接口，而多个父接口中包含方法签名相同的默认方法时，怎么办呢？**
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image493.jpeg)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image493.jpeg)
 
 无论你多难抉择，最终都是要做出选择的。
 
@@ -15805,7 +15805,7 @@ USB3.0规范中规定最大传输速率是5Gbps(500MB/s)，最大输出电流是
 
 ### 7.7 接口与抽象类之间的对比
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image494.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image494.png)
 
 > 在开发中，常看到一个类不是去继承一个已经实现好的类，而是要么继承抽象类，要么实现接口。
 
@@ -15881,11 +15881,11 @@ USB3.0规范中规定最大传输速率是5Gbps(500MB/s)，最大输出电流是
 
 阿里的一个工程师，声明的属性和方法如下：
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image495.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image495.png)
 
 其中，有一个乘坐交通工具的方法takingVehicle()，在此方法中调用交通工具的run()。为了出行方便，他买了一辆捷安特自行车、一辆雅迪电动车和一辆奔驰轿车。这里涉及到的相关类及接口关系如下：
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image496.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image496.png)
 
 其中，电动车增加动力的方式是充电，轿车增加动力的方式是加油。在具体交通工具的run()中调用其所在类的相关属性信息。
 
@@ -15911,7 +15911,7 @@ USB3.0规范中规定最大传输速率是5Gbps(500MB/s)，最大输出电流是
 
 根据内部类声明的位置（如同变量的分类），我们可以分为：
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image497.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image497.png)
 
 ### 8.2 成员内部类
 
@@ -16930,9 +16930,9 @@ annotation类型作说明。
 
 **白盒测试：**需要写代码的。关注程序具体的执行流程。
 
-![image-20220511181800694](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image498.png)
+![image-20220511181800694](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image498.png)
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image499.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image499.png)
 
 #### 10.6.2 JUnit单元测试介绍
 
@@ -16946,31 +16946,31 @@ testing framework），供Java开发人员编写单元测试之用。
 #### 10.6.3 引入本地JUnit.jar
 
 第1步：在项目中File-Project
-Structure中操作：添加Libraries库![image-20211228180938922](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image500.png)![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image501.png)
+Structure中操作：添加Libraries库![image-20211228180938922](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image500.png)![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image501.png)
 
 其中，junit-libs包内容如下：
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image502.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image502.png)
 
 第2步：选择要在哪些module中应用JUnit库
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image503.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image503.png)
 
 第3步：检查是否应用成功
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image504.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image504.png)
 
 **注意Scope：选择Compile，否则编译时，无法使用JUnit。**
 
 第4步：下次如果有新的模块要使用该libs库，这样操作即可
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image505.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image505.png)
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image506.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image506.png)
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image507.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image507.png)
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image508.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image508.png)
 
 #### 10.6.4 编写和运行@Test单元测试方法
 
@@ -17012,9 +17012,9 @@ JUnit4版本，要求@Test标记的方法必须满足如下要求：
 
 **2. 配置文件位置：**
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image510.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image510.png)
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image511.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image511.png)
 
 添加完成之后，重启IDEA即可。
 
@@ -17027,7 +17027,7 @@ JUnit4版本，要求@Test标记的方法必须满足如下要求：
 
 #### 10.6.6 定义test测试方法模板
 
-选中自定义的模板组，![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image512.png)点击"+"（1.Live Template）来定义模板。
+选中自定义的模板组，![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image512.png)点击"+"（1.Live Template）来定义模板。
 
 ## 11. 包装类
 
@@ -17055,7 +17055,7 @@ Java提供了两个类型系统，`基本数据类型`与`引用数据类型`。
 
 Java针对八种基本数据类型定义了相应的引用类型：包装类（封装类）。有了类的特点，就可以调用类中的方法，Java才是真正的面向对象。
 
-![image-20220329001912486](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image513.png)
+![image-20220329001912486](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image513.png)
 
 封装以后的，内存结构对比：
 
@@ -17064,7 +17064,7 @@ Java针对八种基本数据类型定义了相应的引用类型：包装类（�
     	Integer obj = new Integer(520);
     }
 
-![image-20220514163725830](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image514.png)
+![image-20220514163725830](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image514.png)
 
 ### 11.3 自定义包装类
 
@@ -17173,7 +17173,7 @@ Java针对八种基本数据类型定义了相应的引用类型：包装类（�
 
     int i = new Integer(“12”);
 
-其他方式小结：![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image515.png)
+其他方式小结：![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image515.png)
 
 ### 11.6 包装类的其它API
 
@@ -17345,7 +17345,7 @@ Java针对八种基本数据类型定义了相应的引用类型：包装类（�
 
 ## 本章专题与脉络
 
-![第3阶段：Java高级应用-第09章](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image516.png)
+![第3阶段：Java高级应用-第09章](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image516.png)
 
 第3阶段：Java高级应用-第09章
 
@@ -17355,11 +17355,11 @@ Java针对八种基本数据类型定义了相应的引用类型：包装类（�
 
 男主角小明每天开车上班，正常车程1小时。但是，不出意外的话，可能会出现意外。
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image517.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image517.png)
 
 出现意外，即为异常情况。我们会做相应的处理。如果不处理，到不了公司。处理完了，就可以正常开车去公司。
 
-![image-20220520210320301](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image518.png)
+![image-20220520210320301](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image518.png)
 
 ### 1.2 什么是程序的异常
 
@@ -17403,7 +17403,7 @@ Java中把不同的异常用不同的类表示，一旦发生某种异常，就`
 
 上述程序执行过程图解：
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image519.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image519.png)
 
 ### 1.4 如何对待异常
 
@@ -17452,13 +17452,13 @@ Throwable可分为两类：Error和Exception。分别对应着`java.lang.Error`�
 
 -   我们本章讲的异常处理，其实针对的就是Exception。
 
-![image-20220511161910951](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image520.png)
+![image-20220511161910951](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image520.png)
 
 ### 2.3 编译时异常和运行时异常
 
 Java程序的执行分为编译时过程和运行时过程。有的错误只有在`运行时`才会发生。比如：除数为0，数组下标越界等。
 
-![image-20220330002449526](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image521.png)
+![image-20220330002449526](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image521.png)
 
 因此，根据异常可能出现的阶段，可以将异常分为：
 
@@ -17468,7 +17468,7 @@ Java程序的执行分为编译时过程和运行时过程。有的错误只有�
 
     -   **j**ava.lang.RuntimeException:类及它的子类都是运行时异常。比如：ArrayIndexOutOfBoundsException:数组下标越界异常，ClassCastException类型转换异常。
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image522.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image522.png)
 
 ## 3. 常见的错误和异常
 
@@ -17619,7 +17619,7 @@ Java采用的异常处理机制，是`将异常处理的程序代码集中在一
 
 方式二：throws + 异常类型
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image523.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image523.png)
 
 ### 4.2 方式1：捕获异常（try-catch-finally）
 
@@ -17658,7 +17658,7 @@ Java提供了异常处理的**抓抛模型**。
 
 -   如果在程序运行时，try块中的代码发生了异常，但是所有catch分支都无法匹配（捕获）这个异常，那么JVM将会终止当前方法的执行，并把异常对象"抛"给调用者。如果调用者不处理，程序就挂了。
 
-![image-20220503122722605](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image524.png)
+![image-20220503122722605](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image524.png)
 
 **2、try**
 
@@ -17691,7 +17691,7 @@ Java提供了异常处理的**抓抛模型**。
 ```{=html}
 <!-- -->
 ```
--   ![image-20220331180736381](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image525.png)
+-   ![image-20220331180736381](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image525.png)
 
 #### 4.2.2 使用举例
 
@@ -17753,7 +17753,7 @@ Java提供了异常处理的**抓抛模型**。
 
 #### 4.2.3 finally使用及举例
 
-![image-20220331215517077](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image526.png)
+![image-20220331215517077](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image526.png)
 
 -   因为异常会引发程序跳转，从而会导致有些语句执行不到。而程序中有一些特定的代码无论异常是否发生，都`需要执行`。例如，数据库连接、输入流输出流、Socket连接、Lock锁的关闭等，这样的代码通常就会放到finally块中。所以，我们通常将一定要被执行的代码声明在finally中。
 
@@ -17931,7 +17931,7 @@ Java提供了异常处理的**抓抛模型**。
 ```{=html}
 <!-- -->
 ```
--   ![image-20220331112000671](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image527.png)
+-   ![image-20220331112000671](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image527.png)
 
 ```{=html}
 <!-- -->
@@ -18375,7 +18375,7 @@ message)构造器。
 
 ### 8.1 小结：异常处理5个关键字
 
-![image-20220330003738109](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image528.png)
+![image-20220330003738109](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image528.png)
 
 > 类比：上游排污，下游治污
 
@@ -18389,9 +18389,9 @@ message)构造器。
 
 世界上最真情的`相依`，是你在`try`我在`catch`。无论你发神马脾气，我都默默承受，静静处理。到那时，再来期待我们的`finally`。
 
-**歌词：**![image-20220511163035280](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image529.png)
+**歌词：**![image-20220511163035280](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image529.png)
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image530.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image530.png)
 
 # 
 
@@ -18401,13 +18401,13 @@ message)构造器。
 
 ## 本章专题与脉络
 
-![第3阶段：Java高级应用-第10章](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image531.png)
+![第3阶段：Java高级应用-第10章](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image531.png)
 
 第3阶段：Java高级应用-第10章
 
 我们之前学习的程序在没有跳转语句的情况下，都是由上至下沿着一条路径依次执行。现在想要设计一个程序，可以同时有多条执行路径同时执行。比如，`一边游戏，一边``qq``聊天，一边听歌`，怎么设计？
 
-![c3dcb61e3b](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image532.png)
+![c3dcb61e3b](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image532.png)
 
 要解决上述问题，需要使用`多进程`或者`多线程`来解决。
 
@@ -18431,7 +18431,7 @@ message)构造器。
 
     -   一个进程同一时间若`并行`执行多个线程，就是支持多线程的。
 
-> ![image-20220331233204504](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image533.png)
+> ![image-20220331233204504](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image533.png)
 
 -   线程作为`CPU``调度和执行的最小单位`。
 
@@ -18439,7 +18439,7 @@ message)构造器。
 
 -   下图中，红框的蓝色区域为线程独享，黄色区域为线程共享。
 
-> ![image-20220514175737426](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image534.png)
+> ![image-20220514175737426](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image534.png)
 
 -   注意：
 
@@ -18453,15 +18453,15 @@ message)构造器。
 
 1、每个应用程序的运行都是一个进程
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image535.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image535.png)
 
 2、一个应用程序的多次运行，就是多个进程
 
-![1563267431480](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image536.png)
+![1563267431480](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image536.png)
 
 3、一个进程中包含多个线程
 
-![1563270525077](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image537.png)
+![1563270525077](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image537.png)
 
 ### 1.3 线程调度
 
@@ -18484,7 +18484,7 @@ message)构造器。
 -   让`优先级高`的线程以`较大的概率`优先使用
     CPU。如果线程的优先级相同，那么会随机选择一个(线程随机性)，Java使用的为抢占式调度。
 
-    ![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image538.png)
+    ![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image538.png)
 
 ### 1.4 多线程程序的优点
 
@@ -18519,18 +18519,18 @@ message)构造器。
 ```{=html}
 <!-- -->
 ```
--   ![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image539.png)
+-   ![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image539.png)
 
-    ![image-20220513181758585](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image540.png)
+    ![image-20220513181758585](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image540.png)
 
 ```{=html}
 <!-- -->
 ```
 -   **并发（concurrency）**：指两个或多个事件在`同一个时间段内`发生。即在一段时间内，有`多条指令`在`单个``CPU`上`快速轮换、交替`执行，使得在宏观上具有多个进程同时执行的效果。
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image541.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image541.png)
 
--   ![image-20220513181815978](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image542.png)
+-   ![image-20220513181815978](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image542.png)
 
 在操作系统中，启动了多个程序，`并发`指的是在一段时间内宏观上有多个程序同时运行，这在单核
 CPU
@@ -18608,7 +18608,7 @@ Java通过继承Thread类来**创建**并**启动多线程**的步骤如下：
         }
     }
 
-![image-20220401221215860](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image543.png)
+![image-20220401221215860](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image543.png)
 
 > 注意：
 >
@@ -18674,7 +18674,7 @@ Runnable接口来实现多线程，最终还是通过Thread的对象的API来控
 说明：Runnable对象仅仅作为Thread对象的target，Runnable实现类里包含的run()方法仅作为线程执行体。
 而实际的线程对象依然是Thread实例，只是该Thread线程负责执行其target的run()方法。
 
-![image-20220401222212377](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image544.png)
+![image-20220401222212377](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image544.png)
 
 ### 2.4 变形写法
 
@@ -18869,7 +18869,7 @@ Thread类实际上也是实现了Runnable接口的类。即：
         }
     }
 
-生产实践中的趣事：![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image545.jpeg)
+生产实践中的趣事：![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image545.jpeg)
 
 ### 3.5 守护线程（了解）
 
@@ -18914,7 +18914,7 @@ Java语言使用Thread类及其子类的对象来表示线程，在它的一个�
 
 线程的生命周期有五种状态：新建（New）、就绪（Runnable）、运行（Running）、阻塞（Blocked）、死亡（Dead）。CPU需要在多条线程之间切换，于是线程状态会多次在运行、阻塞、就绪之间切换。
 
-![image-20220401002307038](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image546.png)
+![image-20220401002307038](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image546.png)
 
 **1.新建**
 
@@ -19018,9 +19018,9 @@ Java语言使用Thread类及其子类的对象来表示线程，在它的一个�
 
 说明：当从WAITING或TIMED_WAITING恢复到Runnable状态时，如果发现当前线程没有得到监视器锁，那么会立刻转入BLOCKED状态。
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image547.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image547.png)
 
-或![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image548.jpeg)
+或![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image548.jpeg)
 
 > 我们在翻阅API的时候会发现Timed Waiting（计时等待） 与
 > Waiting（无限等待） 状态联系还是很紧密的， 比如Waiting（无限等待）
@@ -19066,7 +19066,7 @@ Java语言使用Thread类及其子类的对象来表示线程，在它的一个�
 
 命令行演示：
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image549.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image549.png)
 
 ## 5. 线程安全问题及解决
 
@@ -19074,11 +19074,11 @@ Java语言使用Thread类及其子类的对象来表示线程，在它的一个�
 
 举例：
 
-![image-20220401233218326](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image550.png)
+![image-20220401233218326](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image550.png)
 
 类比：
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image551.GIF)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image551.GIF)
 
 ### 5.1 同一个资源问题和线程安全问题
 
@@ -19423,7 +19423,7 @@ Java语言使用Thread类及其子类的对象来表示线程，在它的一个�
 要解决上述多线程并发访问一个资源的安全性问题:也就是解决重复票与不存在票问题，Java中提供了同步机制
 (synchronized)来解决。
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image552.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image552.png)
 
 根据案例简述：
 
@@ -19884,7 +19884,7 @@ Java》中，是这么说的：对于并发工作，你需要某种方式来防�
 
 不同的线程分别占用对方需要的同步资源不放弃，都在等待对方放弃自己需要的同步资源，就形成了线程的死锁。
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image553.jpeg)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image553.jpeg)
 
 > 【小故事】
 >
@@ -20519,7 +20519,7 @@ wait():可以指定时间也可以无限等待直到notify或notifyAll。
 
 **思路：**提前创建好多个线程，放入线程池中，使用时直接获取，使用完放回池中。可以避免频繁创建销毁、实现重复利用。类似生活中的公共交通工具。
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image554.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image554.png)
 
 **好处：**
 
@@ -20624,7 +20624,7 @@ wait():可以指定时间也可以无限等待直到notify或notifyAll。
 
 ## 本章专题与脉络
 
-![第3阶段：Java高级应用-第11章](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image555.png)
+![第3阶段：Java高级应用-第11章](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image555.png)
 
 第3阶段：Java高级应用-第11章
 
@@ -20646,7 +20646,7 @@ wait():可以指定时间也可以无限等待直到notify或notifyAll。
 ```{=html}
 <!-- -->
 ```
--   ![image-20220514184404024](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image556.png)
+-   ![image-20220514184404024](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image556.png)
 
         //jdk8中的String源码：
         public final class String
@@ -20693,7 +20693,7 @@ JDK6中，字符串常量池在方法区。JDK7开始，就移到堆空间，直
 
 举例内存结构分配：
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image557.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image557.png)
 
 #### 1.2.2 练习类型1：拼接
 
@@ -20703,11 +20703,11 @@ JDK6中，字符串常量池在方法区。JDK7开始，就移到堆空间，直
     // 内存中只有一个"hello"对象被创建，同时被s1和s2共享。
     对应内存结构为：（以下内存结构以JDK6为例绘制）：
 
-![image-20220405152839525](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image558.png)
+![image-20220405152839525](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image558.png)
 
 进一步：
 
-![image-20220405152941599](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image559.png)
+![image-20220405152941599](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image559.png)
 
     Person p1 = new Person();
     p1.name = “Tom";
@@ -20719,13 +20719,13 @@ JDK6中，字符串常量池在方法区。JDK7开始，就移到堆空间，直
     System.out.println(p1.name == p2.name); //
     System.out.println(p1.name == "Tom"); //
 
-![image-20220405153027693](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image560.png)
+![image-20220405153027693](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image560.png)
 
 #### 1.2.3 练习类型2：new
 
 String str1 = "abc"; 与 String str2 = new String("abc");的区别？
 
-![image-20220405160149200](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image561.png)
+![image-20220405160149200](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image561.png)
 
 str2
 首先指向堆中的一个字符串对象，然后堆中字符串的value数组指向常量池中常量对象的value数组。
@@ -20746,7 +20746,7 @@ str2
     System.out.println(s1 == s4);//false
     System.out.println(s3 == s4);//false
 
-![image-20220405160321172](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image562.png)
+![image-20220405160321172](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image562.png)
 
 练习：String str2 = new String(\"hello\"); 在内存中创建了几个对象？
 
@@ -21446,15 +21446,15 @@ replacement 替换此字符串匹配给定的正则表达式的第一个子字�
         StringBuffer buffer = new StringBuffer("我喜欢学习"); 
         buffer.append("数学"); 
 
-    ![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image563.png)
+    ![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image563.png)
 
-![image-20220228153030902](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image564.png)
+![image-20220228153030902](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image564.png)
 
 **继承结构：**
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image565.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image565.png)
 
-![image-20220405174414780](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image566.png)
+![image-20220405174414780](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image566.png)
 
 -   StringBuilder 和 StringBuffer
     非常类似，均代表可变的字符序列，而且提供相关功能的方法也一样。
@@ -21493,7 +21493,7 @@ xx)：在\[index\]位置插入xx （8）int length()：返回存储的字符数�
 ```{=html}
 <!-- -->
 ```
--   ![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image567.png)
+-   ![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image567.png)
 
 **2、其它API**
 
@@ -21705,7 +21705,7 @@ java.text.SimpleDateFormat类是一个不与语言环境有关的方式来格式
     -   public Date parse(String
         source)：从给定字符串的开始解析文本，以生成一个日期。
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image568.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image568.png)
 
     //格式化
     @Test
@@ -21728,7 +21728,7 @@ java.text.SimpleDateFormat类是一个不与语言环境有关的方式来格式
 
 ### 3.4 java.util.Calendar(日历)
 
-![image-20220511105252261](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image569.png)
+![image-20220511105252261](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image569.png)
 
 -   Date类的API大部分被废弃了，替换为Calendar。
 
@@ -21741,7 +21741,7 @@ java.text.SimpleDateFormat类是一个不与语言环境有关的方式来格式
     ```{=html}
     <!-- -->
     ```
-    -   ![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image570.png)
+    -   ![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image570.png)
 
     ```{=html}
     <!-- -->
@@ -21751,7 +21751,7 @@ java.text.SimpleDateFormat类是一个不与语言环境有关的方式来格式
     ```{=html}
     <!-- -->
     ```
-    -   ![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image571.png)
+    -   ![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image571.png)
 
 -   一个Calendar的实例是系统时间的抽象表示，可以修改或获取
     YEAR、MONTH、DAY*OF*WEEK、HOUR*OF*DAY 、MINUTE、SECOND等
@@ -21775,7 +21775,7 @@ java.text.SimpleDateFormat类是一个不与语言环境有关的方式来格式
 ```{=html}
 <!-- -->
 ```
--   ![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image572.png)
+-   ![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image572.png)
 
 ```{=html}
 <!-- -->
@@ -21850,7 +21850,7 @@ java.text.SimpleDateFormat类是一个不与语言环境有关的方式来格式
 
 闰年计算公式：年份可以被4整除但不能被100整除，或者可以被400整除。
 
-![image-20220503120722810](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image573.png)
+![image-20220503120722810](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image573.png)
 
 ## 4. JDK8：新的日期时间API
 
@@ -22009,7 +22009,7 @@ Java 8 以一个新的开始为 Java 创建优秀的 API。新的日期时间API
 >
 > instant.atOffset(ZoneOffset.ofHours(8));
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image574.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image574.png)
 
 > 整个地球分为二十四时区，每个时区都有自己的本地时间。北京时区是东八区，领先UTC八个小时，在电子邮件信头的Date域记为+0800。如果在电子邮件的信头中有这么一行：
 >
@@ -22308,7 +22308,7 @@ TemporalAdjuster 的实现。
 
 我们知道基本数据类型的数据（除boolean类型外）需要比较大小的话，之间使用比较运算符即可，但是引用数据类型是不能直接使用比较运算符来比较大小的。那么，如何解决这个问题呢？
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image575.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image575.png)
 
 -   在Java中经常会涉及到对象数组的排序问题，那么就涉及到对象之间的比较问题。
 
@@ -22708,7 +22708,7 @@ TemporalAdjuster 的实现。
     ```{=html}
     <!-- -->
     ```
-    -   ![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image576.png)
+    -   ![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image576.png)
 
 -   举例
 
@@ -23058,7 +23058,7 @@ TemporalAdjuster 的实现。
 
 ## 本章专题与脉络
 
-![第3阶段：Java高级应用-第12章](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image577.png)
+![第3阶段：Java高级应用-第12章](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image577.png)
 
 第3阶段：Java高级应用-第12章
 
@@ -23066,7 +23066,7 @@ TemporalAdjuster 的实现。
 
 ### 1.1 生活中的容器
 
-![image-20220523190743146](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image578.png)
+![image-20220523190743146](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image578.png)
 
 ### 1.2 数组的特点与弊端
 
@@ -23119,21 +23119,21 @@ Java 集合可分为 Collection 和 Map 两大体系：
 
 -   图示：集合框架全图
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image579.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image579.png)
 
 -   简图1：**Collection接口继承树**
 
-![image-20220407203244029](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image580.png)
+![image-20220407203244029](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image580.png)
 
 -   简图2：**Map接口继承树**
 
-![image-20220407203412665](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image581.png)
+![image-20220407203412665](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image581.png)
 
 ### 1.4 集合的使用场景
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image582.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image582.png)
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image583.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image583.png)
 
 ## 2. Collection接口及方法
 
@@ -23202,7 +23202,7 @@ other)：添加other集合中的所有元素对象到当前集合中，即this =
 
 > 注意：coll.addAll(other);与coll.add(other);
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image584.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image584.png)
 
 ### 2.2 判断
 
@@ -23464,7 +23464,7 @@ coll)：从当前集合中删除两个集合中不同的元素，使得当前集
 
 Iterator迭代器对象在遍历集合时，内部采用指针的方式来跟踪集合中的元素，接下来通过一个图例来演示Iterator对象迭代元素的过程：
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image585.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image585.png)
 
 使用Iterator迭代器删除元素：java.util.Iterator迭代器中有一个方法：void
 remove() ;
@@ -23605,7 +23605,7 @@ remove() ;
 
 -   对于集合的遍历，增强for的内部原理其实是个Iterator迭代器。如下图。
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image586.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image586.png)
 
 -   它用于遍历Collection和数组。通常只进行遍历元素，不要在遍历的过程中对集合元素进行增删操作。
 
@@ -23637,7 +23637,7 @@ remove() ;
 
     -   举例：List集合存储数据，就像银行门口客服，给每一个来办理业务的客户分配序号：第一个来的是"张三"，客服给他分配的是0；第二个来的是"李四"，客服给他分配的1；以此类推，最后一个序号应该是"总人数-1"。
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image587.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image587.png)
 
 -   JDK
     API中List接口的实现类常用的有：`ArrayList`、`LinkedList`和`Vector`。
@@ -23730,13 +23730,13 @@ List除了从Collection集合继承的方法外，List
 ```{=html}
 <!-- -->
 ```
--   ![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image588.png)
+-   ![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image588.png)
 
 ### 4.4 List的实现类之二：LinkedList
 
 -   对于频繁的插入或删除元素的操作，建议使用LinkedList类，效率较高。这是由底层采用链表（双向链表）结构存储数据决定的。
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image589.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image589.png)
 
 -   特有方法：
 
@@ -23804,7 +23804,7 @@ List除了从Collection集合继承的方法外，List
 ```{=html}
 <!-- -->
 ```
--   ![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image590.png)
+-   ![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image590.png)
 
 ```{=html}
 <!-- -->
@@ -23899,7 +23899,7 @@ s)统计集合中指定元素出现的次数
 
 4、效果如下
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image591.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image591.png)
 
     package com.atguigu.test02;
 
@@ -24330,7 +24330,7 @@ s)统计集合中指定元素出现的次数
 -   LinkedHashSet`插入性能略低`于 HashSet，但在`迭代访问` Set
     里的全部元素时有很好的性能。
 
-![image-20220408235936404](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image592.png)
+![image-20220408235936404](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image592.png)
 
 举例：
 
@@ -24835,13 +24835,13 @@ s)统计集合中指定元素出现的次数
 ```{=html}
 <!-- -->
 ```
--   ![image-20220409001015034](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image593.png)
+-   ![image-20220409001015034](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image593.png)
 
 ### 6.2 Map中key-value特点
 
 这里主要以HashMap为例说明。HashMap中存储的key、value的特点如下：
 
-![image-20220409001213720](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image594.png)
+![image-20220409001213720](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image594.png)
 
 -   Map 中的 `key``用``Set``来存放`，`不允许重复`，即同一个 Map
     对象所对应的类，须重写hashCode()和equals()方法
@@ -24849,7 +24849,7 @@ s)统计集合中指定元素出现的次数
 ```{=html}
 <!-- -->
 ```
--   ![image-20220514190412763](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image595.png)
+-   ![image-20220514190412763](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image595.png)
 
 ```{=html}
 <!-- -->
@@ -24978,7 +24978,7 @@ s)统计集合中指定元素出现的次数
 
 例如：
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image596.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image596.png)
 
     //方式1
 
@@ -25148,7 +25148,7 @@ s)统计集合中指定元素出现的次数
 
 效果演示：
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image597.png)\
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image597.png)\
 `class`` CityMap``{`\
 `	`\
 `	``public`` ``static`` ``Map`` model ``=`` ``new`` ``HashMap``();`\
@@ -25494,7 +25494,7 @@ Collections
 -   Collections 类中提供了多个 synchronizedXxx()
     方法，该方法可使将指定集合包装成线程同步的集合，从而可以解决多线程并发访问集合时的线程安全问题：
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image598.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image598.png)
 
 ### 7.2 举例
 
@@ -25662,7 +25662,7 @@ Collections
 
 效果演示：
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image599.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image599.png)
 
 提示：
 
@@ -25714,7 +25714,7 @@ Collections
 
 **练习3：**模拟斗地主洗牌和发牌并对牌进行排序的代码实现。
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image600.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image600.png)
 
 提示：考查HashMap、TreeSet、ArrayList、Collections
 
@@ -25776,7 +25776,7 @@ Collections
 
 ## 本章专题与脉络
 
-![第3阶段：Java高级应用-第13章](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image601.png)
+![第3阶段：Java高级应用-第13章](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image601.png)
 
 第3阶段：Java高级应用-第13章
 
@@ -25786,15 +25786,15 @@ Collections
 
 -   举例1：中药店，每个抽屉外面贴着标签
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image602.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image602.png)
 
 -   举例2：超市购物架上很多瓶子，每个瓶子装的是什么，有标签
 
-![image-20220918230534965](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image603.png)
+![image-20220918230534965](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image603.png)
 
 -   举例3：家庭厨房中：
 
-![image-20220514191533296](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image604.png)
+![image-20220514191533296](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image604.png)
 
 > Java中的泛型，就类似于上述场景中的`标签`。
 
@@ -25802,7 +25802,7 @@ Collections
 
 在Java中，我们在声明方法时，当在完成方法功能时如果有`未知的数据`需要参与，这些未知的数据需要在调用方法时才能确定，那么我们把这样的数据通过`形参`表示。在方法体中，用这个形参名来代表那个未知的数据，而调用者在调用时，对应的传入`实参`就可以了。
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image605.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image605.png)
 
 受以上启发，JDK1.5设计了泛型的概念。泛型即为"`类型参数`"，这个类型参数在声明它的类、接口或方法中，代表未知的某种通用类型。
 
@@ -25818,9 +25818,9 @@ type）"的概念，允许我们在创建集合时指定集合元素的类型**�
 `java.lang.Comparable`接口和`java.util.Comparator`接口，是用于比较对象大小的接口。这两个接口只是限定了当一个对象大于另一个对象时返回正整数，小于返回负整数，等于返回0，但是并不确定是什么类型的对象比较大小。JDK5.0之前只能用Object类型表示，使用时既麻烦又不安全，因此
 JDK5.0 给它们增加了泛型。
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image606.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image606.png)
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image607.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image607.png)
 
 其中`<T>`就是类型参数，即泛型。
 
@@ -25836,11 +25836,11 @@ JDK5.0 给它们增加了泛型。
 
 **集合中没有使用泛型时：**
 
-![image-20220411001522636](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image608.png)
+![image-20220411001522636](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image608.png)
 
 **集合中使用泛型时：**
 
-![image-20220411001549747](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image609.png)
+![image-20220411001549747](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image609.png)
 
 > Java泛型可以保证如果程序在编译时没有发出警告，运行时就不会产生ClassCastException异常。即，把不安全的因素在编译期间就排除了，而不是运行期；既然通过了编译，那么类型一定是符合要求的，就避免了类型转换。
 >
@@ -26714,7 +26714,7 @@ public static void method2( E\[\] e);
 
 比如：String是Object的子类，但是List并不是List的子类。
 
-![image-20220411003422259](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image610.png)
+![image-20220411003422259](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image610.png)
 
     public void testGenericAndSubClass() {
         Person[] persons = null;
@@ -27010,7 +27010,7 @@ public static void method2( E\[\] e);
 
 用户在设计类的时候往往会使用类的关联关系，例如，一个人中可以定义一个信息的属性，但是一个人可能有各种各样的信息（如联系方式、基本信息等），所以此信息属性的类型就可以通过泛型进行声明，然后只要设计相应的信息类即可。
 
-![image-20220411004301224](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image611.png)
+![image-20220411004301224](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image611.png)
 
     interface Info{		// 只有此接口的子类才是表示人的信息
     }
@@ -27113,13 +27113,13 @@ public static void method2( E\[\] e);
 
 ## 本章专题与脉络
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image612.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image612.png)
 
 ## 1. 数据结构剖析
 
 我们举一个形象的例子来理解数据结构的作用：
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image613.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image613.png)
 
 > **战场：**程序运行所需的软件、硬件环境
 >
@@ -27131,11 +27131,11 @@ public static void method2( E\[\] e);
 >
 > **战术和策略：**数据结构
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image614.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image614.png)
 
 上图：没有战术，打仗事倍功半
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image615.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image615.png)
 
 上图：有战术，打仗事半功倍
 
@@ -27156,7 +27156,7 @@ public static void method2( E\[\] e);
 
 -   **图形结构**：数据结构中的元素存在`多对多`的相互关系。比如：全国铁路网、地铁图
 
-![image-20220824011022664](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image616.png)
+![image-20220824011022664](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image616.png)
 
 ### 1.2 研究对象二：数据的存储结构（或物理结构）
 
@@ -27172,7 +27172,7 @@ public static void method2( E\[\] e);
 -   缺点：
     必须静态分配连续空间，内存空间的利用率比较低。插入或删除可能需要移动大量元素，效率比较低
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image617.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image617.png)
 
 **结构2：链式结构**
 
@@ -27182,7 +27182,7 @@ public static void method2( E\[\] e);
 
 -   缺点：需要额外的空间来表达数据之间的逻辑关系，不支持下标访问和随机访问。
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image618.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image618.png)
 
 **结构3：索引结构**
 
@@ -27193,7 +27193,7 @@ public static void method2( E\[\] e);
 -   缺点：
     增加了附加的索引表，会占用较多的存储空间。在增加和删除数据时要修改索引表，因而会花费较多的时间。
 
-![image-20220521115200921](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image619.png)
+![image-20220521115200921](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image619.png)
 
 **结构4：散列结构**
 
@@ -27203,7 +27203,7 @@ public static void method2( E\[\] e);
 
 -   缺点：不支持排序，一般比用线性表存储需要更多的空间，并且记录的关键字不能重复。
 
-![image-20220521115734571](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image620.png)
+![image-20220521115734571](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image620.png)
 
 ### 1.3 研究对象三：运算结构
 
@@ -27219,7 +27219,7 @@ public static void method2( E\[\] e);
 
 ### 1.4 小结
 
-![数据结构](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image621.png)
+![数据结构](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image621.png)
 
 ## 2. 一维数组
 
@@ -27238,11 +27238,11 @@ public static void method2( E\[\] e);
 
 例如：整型数组
 
-![1563432676234](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image622.png)
+![1563432676234](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image622.png)
 
 例如：对象数组
 
-![1563432696340](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image623.png)
+![1563432696340](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image623.png)
 
 -   物理结构特点：
 
@@ -27254,7 +27254,7 @@ public static void method2( E\[\] e);
 
 -   具体的，如下图：
 
-![数据结构-一维数组](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image624.png)
+![数据结构-一维数组](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image624.png)
 
 数据结构-一维数组
 
@@ -27375,13 +27375,13 @@ public static void method2( E\[\] e);
 
 -   存储特点：链表由一系列结点node（链表中每一个元素称为结点）组成，结点可以在代码执行过程中动态创建。每个结点包括两个部分：一个是存储数据元素的`数据域`，另一个是存储下一个结点地址的`指针域`。
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image625.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image625.png)
 
 -   常见的链表结构有如下的形式：
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image626.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image626.png)
 
-![数据结构-链表](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image627.png)
+![数据结构-链表](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image627.png)
 
 数据结构-链表
 
@@ -27389,7 +27389,7 @@ public static void method2( E\[\] e);
 
 #### 3.2.1 自定义单向链表
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image628.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image628.png)
 
     /*
     单链表中的节点。
@@ -27481,7 +27481,7 @@ public static void method2( E\[\] e);
 
 #### 3.2.2 自定义双向链表
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image629.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image629.png)
 
     /*
     双向链表中的节点。
@@ -27655,7 +27655,7 @@ public static void method2( E\[\] e);
 ```{=html}
 <!-- -->
 ```
--   ![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image630.png)
+-   ![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image630.png)
 
 ```{=html}
 <!-- -->
@@ -27686,9 +27686,9 @@ public static void method2( E\[\] e);
 
 -   图示：
 
-![image-20220826010258638](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image631.png)
+![image-20220826010258638](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image631.png)
 
-![数据结构-栈](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image632.png)
+![数据结构-栈](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image632.png)
 
 数据结构-栈
 
@@ -27787,15 +27787,15 @@ public static void method2( E\[\] e);
 
 -   图示：
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image633.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image633.png)
 
-![数据结构-队列](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image634.png)
+![数据结构-队列](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image634.png)
 
 ## 6. 树与二叉树
 
 ### 6.1 树的理解
 
-![image-20220521111904272](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image635.png)
+![image-20220521111904272](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image635.png)
 
 **专有名词解释：**
 
@@ -27826,7 +27826,7 @@ public static void method2( E\[\] e);
 二叉树（Binary
 tree）是树形结构的一个重要类型。二叉树特点是每个结点最多只能有两棵子树，且有左右之分。许多实际问题抽象出来的数据结构往往是二叉树形式，二叉树的存储结构及其算法都较为简单，因此二叉树显得特别重要。
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image636.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image636.png)
 
 ### 6.3 二叉树的遍历
 
@@ -27860,7 +27860,7 @@ tree）是树形结构的一个重要类型。二叉树特点是每个结点最�
 -   即先后序遍历左子树，然后再后序遍历右子树，最后访问根
     结点。后序遍历运算访问二叉树各结点是以左、右、根的顺序进行访问的。
 
-![1574575739236](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image637.png)
+![1574575739236](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image637.png)
 
 前序遍历：ABDHIECFG
 
@@ -27870,18 +27870,18 @@ tree）是树形结构的一个重要类型。二叉树特点是每个结点最�
 
 ### 6.4 经典二叉树
 
-![image-20220521153016348](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image638.png)
+![image-20220521153016348](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image638.png)
 
 1、`满二叉树`：
 除最后一层无任何子节点外，每一层上的所有结点都有两个子结点的二叉树。
 第n层的结点数是2的n-1次方，总的结点个数是2的n次方-1
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image639.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image639.png)
 
 2、`完全二叉树`：
 叶结点只能出现在最底层的两层，且最底层叶结点均处于次底层叶结点的左侧。
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image640.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image640.png)
 
 3、`二叉排序``/``查找``/``搜索树`：即为BST (binary search/sort
 tree)。满足如下性质：
@@ -27889,7 +27889,7 @@ tree)。满足如下性质：
 （2）若它的右子树上所有结点的值均大于它的根节点的值；
 （3）它的左、右子树也分别为二叉排序/查找/搜索树。
 
-![image-20220521145208018](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image641.png)
+![image-20220521145208018](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image641.png)
 
 > 对二叉查找树进行中序遍历，得到有序集合。便于检索。
 
@@ -27901,7 +27901,7 @@ tree，AVL）首先是二叉排序树，此外具有以下性质：
 
 > 平衡二叉树的目的是为了减少二叉查找树的层次，提高查找速度。平衡二叉树的常用实现有红黑树、AVL、替罪羊树、Treap、伸展树等。
 
-![image-20220521150151219](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image642.png)
+![image-20220521150151219](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image642.png)
 
 6、`红黑树`：即Red-Black
 Tree。红黑树的每个节点上都有存储位表示节点的颜色，可以是红(Red)或黑(Black)。
@@ -27923,7 +27923,7 @@ O(log n)时间内做查找，插入和删除， 这里的 n 是树中元素的�
 
 -   从任一节点到其每个叶子的所有路径都包含相同数目的黑色节点（确保没有一条路径会比其他路径长出2倍）
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image643.jpeg)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image643.jpeg)
 
 当我们插入或删除节点时，可能会破坏已有的红黑树，使得它不满足以上5个要求，那么此时就需要进行处理，使得它继续满足以上的5个要求：
 
@@ -27931,7 +27931,7 @@ O(log n)时间内做查找，插入和删除， 这里的 n 是树中元素的�
 
 2、`rotation` ：将红黑树某些结点分支进行旋转（左旋或右旋）
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image644.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image644.png)
 
 > 红黑树可以通过红色节点和黑色节点尽可能的保证二叉树的平衡。主要是用它来存储有序的数据，它的时间复杂度是O(logN)，效率非常之高。
 
@@ -27997,7 +27997,7 @@ TreeMap红黑树：
 
 -   集合中可以有`重复`的元素，通过元素的equals方法，来比较是否为重复的元素。
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image587.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image587.png)
 
 > 注意：
 >
@@ -28218,19 +28218,19 @@ Java的List接口的实现类中有两个动态数组的实现：ArrayList 和 V
 
 -   **ArrayList采用数组作为底层实现**
 
-![image-20221029112037297](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image645.png)
+![image-20221029112037297](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image645.png)
 
 -   **ArrayList自动扩容过程**
 
-![image-20221029112107691](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image646.png)
+![image-20221029112107691](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image646.png)
 
 -   **ArrayList的add(E e)方法**
 
-![image-20221029112129161](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image647.png)
+![image-20221029112129161](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image647.png)
 
 -   **ArrayList的add(int index,E e)方法**
 
-![image-20221029112157007](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image648.png)
+![image-20221029112157007](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image648.png)
 
 #### 7.2.4 Vector部分源码分析
 
@@ -28360,7 +28360,7 @@ Java中有双链表的实现：LinkedList，它是List接口的实现类。
 
 LinkedList是一个`双向链表`，如图所示：
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image629.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image629.png)
 
 #### 7.3.1 链表与动态数组的区别
 
@@ -28544,27 +28544,27 @@ LinkedList是一个`双向链表`，如图所示：
 
 -   **只有1个元素的LinkedList**
 
-![image-20221029134437888](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image649.png)
+![image-20221029134437888](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image649.png)
 
 -   **包含4个元素的LinkedList**
 
-![image-20221029134534198](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image650.png)
+![image-20221029134534198](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image650.png)
 
 -   **add(E e)方法**
 
-![image-20221029135013377](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image651.png)
+![image-20221029135013377](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image651.png)
 
 -   **add(int index,E e)方法**
 
-![image-20221029135045120](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image652.png)
+![image-20221029135045120](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image652.png)
 
 -   **remove(Object obj)方法**
 
-![image-20221029134721089](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image653.png)
+![image-20221029134721089](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image653.png)
 
 -   **remove(int index)方法**
 
-![image-20221029134807613](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image654.png)
+![image-20221029134807613](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image654.png)
 
 ## 8. Map接口分析
 
@@ -28574,7 +28574,7 @@ HashMap和Hashtable底层都是哈希表（也称散列表），其中维护了�
 
 使用数组的目的是查询和添加的效率高，可以根据索引直接定位到某个table\[index\]。
 
-![image-20221029144811305](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image655.png)
+![image-20221029144811305](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image655.png)
 
 ### 8.2 HashMap中数据添加过程
 
@@ -28649,7 +28649,7 @@ HashMap和Hashtable底层都是哈希表（也称散列表），其中维护了�
 
 #### 8.3.1 JDK1.7.0_07中源码
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image656.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image656.png)
 
 ##### **1、Entry**
 
@@ -28825,7 +28825,7 @@ key-value被封装为HashMap.Node类型或HashMap.TreeNode类型，它俩都直�
 
 存储到table数组的可能是Node结点对象，也可能是TreeNode结点对象，它们也是Map.Entry接口的实现类。即table\[index\]下的映射关系可能串起来一个链表或一棵红黑树。
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image657.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image657.png)
 
     public class HashMap<K,V>{
         transient Node<K,V>[] table;
@@ -29100,7 +29100,7 @@ key-value被封装为HashMap.Node类型或HashMap.TreeNode类型，它俩都直�
 
 小结：
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image658.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image658.png)
 
 ### 8.4 LinkedHashMap源码剖析
 
@@ -29132,7 +29132,7 @@ LinkedHashMap重写了HashMap中的newNode()方法：
 
 #### 8.4.2 图示
 
-![image-20221029145708224](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image659.png)
+![image-20221029145708224](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image659.png)
 
 ## 9. Set接口分析
 
@@ -29215,14 +29215,14 @@ hash算法是一种可以从任何数据中提取出其"指纹"的数据摘要�
 code、数据摘要或者指纹。比较出名的hash算法有MD5、SHA。hash是具有唯一性且不可逆的，唯一性是指相同的"对象"产生的hash
 code永远是一样的。
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image660.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image660.png)
 
 #### 2、Entry中的hash属性为什么不直接使用key的hashCode()返回值呢？
 
 不管是JDK1.7还是JDK1.8中，都不是直接用key的hashCode值直接与table.length-1计算求下标的，而是先对key的hashCode值进行了一个运算，JDK1.7和JDK1.8关于hash()的实现代码不一样，但是不管怎么样都是为了提高hash
 code值与 (table.length-1)的按位与完的结果，尽量的均匀分布。
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image661.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image661.png)
 
 JDK1.7：
 
@@ -29260,7 +29260,7 @@ table.length会得到一个\[0,table.length-1\]范围的值，正好是下标范
 ②hash 值 & (table.length-1)，任何数 & (table.length-1)的结果也一定在\[0,
 table.length-1\]范围。
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image662.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image662.png)
 
 JDK1.7：
 
@@ -29322,11 +29322,11 @@ JDK1.8：
 
 JDK1.8之间使用：数组+链表的结构。
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image663.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image663.png)
 
 JDK1.8之后使用：数组+链表/红黑树的结构。
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image664.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image664.png)
 
 即hash相同或hash&(table.lengt-1)的值相同，那么就存入同一个"桶"table\[index\]中，使用链表或红黑树连接起来。
 
@@ -29439,7 +29439,7 @@ key-value存储到HashMap中会存储key的hash值，这样就不用在每次查
 
 #### 10、JDK1.7中HashMap的循环链表是怎么回事？如何解决？
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image665.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image665.png)
 
 避免HashMap发生死循环的常用解决方案：
 
@@ -29457,7 +29457,7 @@ HashMap死循环只会发生在JDK1.7版本中，主要原因：头插法+链表
 
 ## 本章专题与脉络
 
-![第3阶段：Java高级应用-第15章](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image666.png)
+![第3阶段：Java高级应用-第15章](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image666.png)
 
 第3阶段：Java高级应用-第15章
 
@@ -29596,7 +29596,7 @@ HashMap死循环只会发生在JDK1.7版本中，主要原因：头插法+链表
 
 > 如果File对象代表的文件或目录存在，则File对象实例初始化时，就会用硬盘中对应文件或目录的属性信息（例如，时间、类型等）为File对象的属性赋值，否则除了路径和名称，File对象的其他属性将会保留默认值。
 
-![image-20220412215446368](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image667.png)
+![image-20220412215446368](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image667.png)
 
 举例：
 
@@ -29914,7 +29914,7 @@ HashMap死循环只会发生在JDK1.7版本中，主要原因：头插法+链表
 
 ## 2. IO流原理及流的分类
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image668.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image668.png)
 
 ### 2.1 Java IO原理
 
@@ -29924,7 +29924,7 @@ HashMap死循环只会发生在JDK1.7版本中，主要原因：头插法+链表
 ```{=html}
 <!-- -->
 ```
--   ![image-20220503123117300](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image669.png)
+-   ![image-20220503123117300](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image669.png)
 
 ```{=html}
 <!-- -->
@@ -29936,7 +29936,7 @@ HashMap死循环只会发生在JDK1.7版本中，主要原因：头插法+链表
 
     -   `输出``output`：将程序（内存）数据输出到磁盘、光盘等存储设备中。
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image670.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image670.png)
 
 ### 2.2 流的分类
 
@@ -29969,7 +29969,7 @@ HashMap死循环只会发生在JDK1.7版本中，主要原因：头插法+链表
     ```{=html}
     <!-- -->
     ```
-    -   ![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image671.png)
+    -   ![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image671.png)
 
     ```{=html}
     <!-- -->
@@ -29979,11 +29979,11 @@ HashMap死循环只会发生在JDK1.7版本中，主要原因：头插法+链表
     ```{=html}
     <!-- -->
     ```
-    -   ![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image672.png)
+    -   ![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image672.png)
 
 小结：图解
 
-![image-20220412225253349](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image673.png)
+![image-20220412225253349](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image673.png)
 
 ### 2.3 流的API
 
@@ -29999,7 +29999,7 @@ HashMap死循环只会发生在JDK1.7版本中，主要原因：头插法+链表
 
 -   由这四个类派生出来的子类名称都是以其父类名作为子类名后缀。
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image674.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image674.png)
 
 **常用的节点流：**
 
@@ -30199,7 +30199,7 @@ Java提供一些字符流类，以字符为单位读写数据，专门用于处�
 
 不同实现方式的类比：
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image675.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image675.png)
 
 #### 3.2.2 FileWriter
 
@@ -30618,7 +30618,7 @@ Java提供一些字符流类，以字符为单位读写数据，专门用于处�
 
 提示：
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image676.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image676.png)
 
     public class FileSecretTest {
         /*
@@ -30724,9 +30724,9 @@ Java提供一些字符流类，以字符为单位读写数据，专门用于处�
 
 -   缓冲流的基本原理：在创建流对象时，内部会创建一个缓冲区数组（缺省使用`8192``个字节``(8Kb)`的缓冲区），通过缓冲区读写，减少系统IO次数，从而提高读写的效率。
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image677.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image677.png)
 
-![image-20220514183413011](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image678.png)
+![image-20220514183413011](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image678.png)
 
 ### 5.1 构造器
 
@@ -31016,11 +31016,11 @@ Java提供一些字符流类，以字符为单位读写数据，专门用于处�
 
 **作用：转换流是字节与字符间的桥梁！**
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image679.jpeg)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image679.jpeg)
 
 具体来说：
 
-![image-20220412231533768](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image680.png)
+![image-20220412231533768](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image680.png)
 
 ### 6.3 InputStreamReader 与 OutputStreamWriter
 
@@ -31247,11 +31247,11 @@ Unicode符号范围 \| UTF-8编码方式
 
     0001 0000-0010 FFFF | 11110xxx 10xxxxxx 10xxxxxx 10xxxxxx
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image154.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image154.png)
 
 -   小结
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image155.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image155.png)
 
 > 注意：在中文操作系统上，ANSI（美国国家标准学会、AMERICAN NATIONAL
 > STANDARDS INSTITUTE:
@@ -31446,7 +31446,7 @@ Java提供了数据流和对象流来处理这些类型的数据：
 
 -   反序列化过程：该字节序列还可以从文件中读取回来，重构对象，对它进行`反序列化`。`对象的数据`、`对象的类型`和`对象中存储的数据`信息，都可以用来在内存中创建对象。
 
-![image-20220503123328452](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image681.png)
+![image-20220503123328452](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image681.png)
 
 **2、序列化机制的重要性**
 
@@ -31467,7 +31467,7 @@ JavaEE 的基础。因此序列化机制是 JavaEE 平台的基础。
 
     -   `public final Object readObject ()` : 读取一个对象。
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image682.jpeg)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image682.jpeg)
 
 ### 7.4 如何实现序列化机制
 
@@ -31728,7 +31728,7 @@ Serializable接口的类都应该有一个表示序列化版本标识符的静�
 
     -   编写Load()方法获得对象，计算客户所需付款
 
-![image-20220503123603551](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image683.png)
+![image-20220503123603551](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image683.png)
 
 ## 8. 其他流的使用
 
@@ -31829,7 +31829,7 @@ Create a program named MyInput.java: Contain the methods for reading
 int, double, float, boolean, short, byte and String values from the
 keyboard.
 
-![image-20220412232254819](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image684.png)
+![image-20220412232254819](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image684.png)
 
     package com.atguigu.java;
     // MyInput.java: Contain the methods for reading int, double, float, boolean, short, byte and
@@ -31892,9 +31892,9 @@ keyboard.
     ```{=html}
     <!-- -->
     ```
-    -   ![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image685.png)
+    -   ![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image685.png)
 
-        ![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image686.png)
+        ![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image686.png)
 
     ```{=html}
     <!-- -->
@@ -32093,7 +32093,7 @@ Apahce软件基金会属于第三方，（Oracle公司第一方，我们自己�
 
 -   在导入commons-io-2.5.jar包之后，内部的API都可以使用。
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image687.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image687.png)
 
 -   IOUtils类的使用
 
@@ -32158,7 +32158,7 @@ Apahce软件基金会属于第三方，（Oracle公司第一方，我们自己�
 
 ## 本章专题与脉络
 
-![第3阶段：Java高级应用-第16章](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image688.png)
+![第3阶段：Java高级应用-第16章](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image688.png)
 
 第3阶段：Java高级应用-第16章
 
@@ -32176,12 +32176,12 @@ Java提供的网络类库，可以实现无痛的网络连接，联网的底层�
 -   **C/S架构**
     ：全称为Client/Server结构，是指客户端和服务器结构。常见程序有QQ、美团app、360安全卫士等软件。
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image689.jpeg)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image689.jpeg)
 
 **B/S架构**
 ：全称为Browser/Server结构，是指浏览器和服务器结构。常见浏览器有IE、谷歌、火狐等。
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image690.jpeg)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image690.jpeg)
 
 两种架构各有优势，但是无论哪种架构，都离不开网络的支持。**网络编程**，就是在一定的协议下，实现两台计算机的通信的程序。
 
@@ -32200,7 +32200,7 @@ Java提供的网络类库，可以实现无痛的网络连接，联网的底层�
 
     -   问题3：找到主机后，如何可靠、高效地进行数据传输
 
-![image-20220415001614195](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image691.png)
+![image-20220415001614195](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image691.png)
 
 ## 2. 网络通信要素
 
@@ -32216,9 +32216,9 @@ Java提供的网络类库，可以实现无痛的网络连接，联网的底层�
 
 **生活类比：**
 
-![image-20220503144420721](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image692.png)
+![image-20220503144420721](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image692.png)
 
-![image-20220503144450241](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image693.png)
+![image-20220503144450241](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image693.png)
 
 ### 2.2 通信要素一：IP地址和域名
 
@@ -32238,7 +32238,7 @@ Address）**，俗称IP。IP地址用来给网络中的一台计算机设备做�
 ```{=html}
 <!-- -->
 ```
--   ![image-20220503145929568](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image694.png)
+-   ![image-20220503145929568](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image694.png)
 
     -   这种方式最多可以表示42亿个。其中，30亿都在北美，亚洲4亿，中国2.9亿。2011年初已经用尽。
 
@@ -32251,7 +32251,7 @@ Address）**，俗称IP。IP地址用来给网络中的一台计算机设备做�
     ```{=html}
     <!-- -->
     ```
-    -   ![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image695.jpeg)
+    -   ![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image695.jpeg)
 
         其中，E类用于科研。
 
@@ -32309,11 +32309,11 @@ Name System，域名系统)负责将域名转化成IP地址，这样才能和主
 
 简单理解：
 
-![image-20220415003729013](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image696.png)
+![image-20220415003729013](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image696.png)
 
 详细理解：
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image697.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image697.png)
 
 47. 在浏览器中输入www . qq .com
     域名，操作系统会先检查自己本地的`hosts``文件`是否有这个网址映射关系，如果有，就先调用这个IP地址映射，完成域名解析。
@@ -32346,7 +32346,7 @@ Name System，域名系统)负责将域名转化成IP地址，这样才能和主
 
 如果端口号被另外一个服务或应用所占用，会导致当前程序启动失败。
 
-![image-20220415004400166](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image698.png)
+![image-20220415004400166](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image698.png)
 
 ### 2.4 通信要素三：网络通信协议
 
@@ -32366,7 +32366,7 @@ Name System，域名系统)负责将域名转化成IP地址，这样才能和主
 
 -   TCP/IP参考模型(或TCP/IP协议)：事实上的国际标准。
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image699.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image699.png)
 
 上图中，OSI参考模型：模型`过于理想化`，未能在因特网上进行广泛推广。
 TCP/IP参考模型(或TCP/IP协议)：事实上的`国际标准`。
@@ -32378,7 +32378,7 @@ TCP/IP参考模型(或TCP/IP协议)：事实上的`国际标准`。
 ```{=html}
 <!-- -->
 ```
--   ![image-20220512234904047](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image700.png)
+-   ![image-20220512234904047](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image700.png)
 
 **TCP/IP协议中的四层介绍：**
 
@@ -32396,7 +32396,7 @@ TCP/IP参考模型(或TCP/IP协议)：事实上的`国际标准`。
 
 -   `物理``+``数据链路层`：链路层是用于定义物理传输通道，通常是对某些网络连接设备的驱动协议，例如针对光纤、网线提供的驱动。
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image701.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image701.png)
 
 ## 2. 谈传输层协议：TCP与UDP协议
 
@@ -32453,7 +32453,7 @@ TCP协议中，在发送数据的准备阶段，客户端与服务器之间的�
 
 -   第三次握手，客户端发送确认的确认
 
-![image-20220415010105484](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image702.png)
+![image-20220415010105484](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image702.png)
 
 > 1、客户端会随机一个初始序列号seq=x，设置SYN=1
 > ，表示这是SYN握手报文。然后就可以把这个 SYN
@@ -32485,7 +32485,7 @@ TCP协议中，在发送数据结束后，释放连接时需要经过四次挥�
 
 -   第四次挥手：客户端接收到服务器最后的释放连接报文后，要`回复一个彻底断开的报文`。这样服务器收到后才会彻底释放连接。这里客户端，发送完最后的报文后，会等待2MSL，因为有可能服务器没有收到最后的报文，那么服务器迟迟没收到，就会再次给客户端发送释放连接的报文，此时客户端在等待时间范围内接收到，会重新发送最后的报文，并重新计时。如果等待2MSL后，没有收到，那么彻底断开。
 
-![image-20220415010205891](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image703.png)
+![image-20220415010205891](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image703.png)
 
 > 1、客户端打算断开连接，向服务器发送FIN报文(FIN标记位被设置为1，1表示为FIN，0表示不是)，FIN报文中会指定一个序列号，之后客户端进入FIN*WAIT*1状态。也就是客户端发出连接释放报文段(FIN报文)，指定序列号seq
 > = u，主动关闭TCP连接，等待服务器的确认。
@@ -32558,7 +32558,7 @@ InetAddress 提供了如下几个常用的方法
         }
     }
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image704.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image704.png)
 
 ### 3.2 Socket类
 
@@ -32711,7 +32711,7 @@ Socket允许程序把网络连接当成一个流，数据在两个Socket间通�
 
 Java语言的基于套接字TCP编程分为服务端编程和客户端编程，其通信模型如图所示：
 
-![image-20220514172833216](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image705.png)
+![image-20220514172833216](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image705.png)
 
 ### 4.2 开发步骤
 
@@ -32863,7 +32863,7 @@ Java语言的基于套接字TCP编程分为服务端编程和客户端编程，�
 
 -   多个客户端可以同时给服务器发送"词语"，服务器可以"同时"处理多个客户端的请求
 
-![image-20220514173031651](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image706.png)
+![image-20220514173031651](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image706.png)
 
 **1、服务器端示例代码**
 
@@ -33192,7 +33192,7 @@ UDP协议没有拥塞控制，所以当网络出现的拥塞不会导致主机�
 
 因此UDP适用于一次只传送少量数据、对可靠性要求不高的应用环境，数据报大小限制在64K以下。
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image707.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image707.png)
 
 类 DatagramSocket 和 DatagramPacket 实现了基于 UDP 协议网络程序。
 
@@ -33400,7 +33400,7 @@ UDP协议中每个数据报都给出了完整的地址信息，因此无须建�
 -   URL类的构造器都声明抛出非运行时异常，必须要对这一异常进行处理，通常是用
     try-catch 语句进行捕获。
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image708.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image708.png)
 
 ### 6.2 URL类常用方法
 
@@ -33486,7 +33486,7 @@ UDP协议中每个数据报都给出了完整的地址信息，因此无须建�
 
 ## 本章专题与脉络
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image709.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image709.png)
 
 ## 1. 反射(Reflection)的概念
 
@@ -33510,11 +33510,11 @@ API取得任何类的内部信息，并能直接操作任意对象的内部属�
 
 加载完类之后，在堆内存的方法区中就产生了一个Class类型的对象（一个类只有一个Class对象），这个对象就包含了完整的类的结构信息。我们可以通过这个对象看到类的结构。`这个对象就像一面镜子，透过这个镜子看到类的结构，所以，我们形象的称之为：反射。`
 
-![image-20220417161529285](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image710.png)
+![image-20220417161529285](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image710.png)
 
 **从内存加载上看反射：**
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image711.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image711.png)
 
 ### 1.3 Java反射机制研究及应用
 
@@ -33576,7 +33576,7 @@ java.lang.reflect.Constructor：代表类的构造器 ... ...
 
 以上的方法返回值的类型是一个Class类，此类是Java反射的源头，实际上所谓反射从程序的运行结果来看也很好理解，即：可以通过对象反射求出类的名称。
 
-![image-20220417162559217](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image712.png)
+![image-20220417162559217](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image712.png)
 
 对象照镜子后可以得到的信息：某个类的属性、方法和构造器、某个类到底实现了哪些接口。对于每个类而言，JRE
 都为其保留一个不变的 Class 类型的对象。一个 Class
@@ -33599,7 +33599,7 @@ type/void/\[\])的有关信息。
 
 #### 2.1.2 内存结构上
 
-![image-20220514180100176](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image713.png)
+![image-20220514180100176](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image713.png)
 
 说明：上图中字符串常量池在JDK6中存储在方法区；JDK7及以后，存储在堆空间。
 
@@ -33737,13 +33737,13 @@ type/void/\[\])的有关信息。
 
 类在内存中完整的生命周期：加载\--\>使用\--\>卸载。其中加载过程又分为：装载、链接、初始化三个阶段。
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image714.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image714.png)
 
 ### 3.2 类的加载过程
 
 当程序主动使用某个类时，如果该类还未被加载到内存中，系统会通过加载、链接、初始化三个步骤来对该类进行初始化。如果没有意外，JVM将会连续完成这三个步骤，所以有时也把这三个步骤统称为类加载。
 
-![image-20220417171411631](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image715.png)
+![image-20220417171411631](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image715.png)
 
 类的加载又分为三个阶段：
 
@@ -33769,7 +33769,7 @@ type/void/\[\])的有关信息。
 
 ### 3.3 类加载器（classloader)
 
-![image-20220417173647473](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image716.png)
+![image-20220417173647473](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image716.png)
 
 #### 3.3.1 类加载器的作用
 
@@ -33777,7 +33777,7 @@ type/void/\[\])的有关信息。
 
 类缓存：标准的JavaSE类加载器可以按要求查找类，但一旦某个类被加载到类加载器中，它将维持加载（缓存）一段时间。不过JVM垃圾回收机制可以回收这些Class对象。
 
-![image-20220417173616344](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image717.png)
+![image-20220417173616344](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image717.png)
 
 #### 3.3.2 类加载器的分类(JDK8为例)
 
@@ -33785,7 +33785,7 @@ JVM支持两种类型的类加载器，分别为`引导类加载器（``Bootstra
 
 从概念上来讲，自定义类加载器一般指的是程序中由开发人员自定义的一类类加载器，但是Java虚拟机规范却没有这么定义，而是将所有派生于抽象类ClassLoader的类加载器都划分为自定义类加载器。无论类加载器的类型如何划分，在程序中我们最常见的类加载器结构主要是如下情况：
 
-![image-20220417173819953](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image718.png)
+![image-20220417173819953](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image718.png)
 
 **（1）启动类加载器（引导类加载器，Bootstrap ClassLoader）**
 
@@ -33809,7 +33809,7 @@ JVM支持两种类型的类加载器，分别为`引导类加载器（``Bootstra
 
 -   从java.ext.dirs系统属性所指定的目录中加载类库，或从JDK的安装目录的jre/lib/ext子目录下加载类库。如果用户创建的JAR放在此目录下，也会自动由扩展类加载器加载。
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image719.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image719.png)
 
 **（3）应用程序类加载器（系统类加载器，AppClassLoader）**
 
@@ -34528,7 +34528,7 @@ Object value = field.get(obj);
 
 #### 4.3.2 调用指定的方法
 
-![image-20220417181700813](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image720.png)
+![image-20220417181700813](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image720.png)
 
 （1）获取该类型的Class对象
 
@@ -34893,7 +34893,7 @@ ReflectTest.java文件：
 
 ## 本章专题与脉络
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image721.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image721.png)
 
 ## 1. Java版本迭代概述
 
@@ -35000,11 +35000,11 @@ JDK个别版本的长期支持，即使发发行了新版本，比如目前最�
 
 ### 1.3 各版本支持时间路线图
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image722.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image722.png)
 
 ### 1.4 各版本介绍
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image723.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image723.png)
 
 #### jdk 9
 
@@ -35253,11 +35253,11 @@ https://openjdk.java.net/projects/jdk/17/
 
     https://www.oracle.com/java/technologies/downloads/archive/
 
-![image-20220525200441935](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image724.png)
+![image-20220525200441935](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image724.png)
 
 > 链接：https://pan.baidu.com/s/15QrBUOvfE9vjlTzN_EeVLg 提取码：yyds
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image725.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image725.png)
 
 ### 1.6 如何学习新特性
 
@@ -35298,7 +35298,7 @@ Java 8 (又称为 JDK 8或JDK1.8) 是 Java 语言开发的一个主要版本。 
 以来最具革命性的版本。Java
 8为Java语言、编译器、类库、开发工具与JVM带来了大量新特性。
 
-![image-20220525201653599](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image726.png)
+![image-20220525201653599](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image726.png)
 
 -   速度更快
 
@@ -35361,11 +35361,11 @@ Java 8 (又称为 JDK 8或JDK1.8) 是 Java 语言开发的一个主要版本。 
 
 ### 2.3 好用的lambda表达式
 
-![lambda表达式](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image727.jpeg)
+![lambda表达式](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image727.jpeg)
 
 lambda表达式
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image728.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image728.png)
 
 ### 2.4 Lambda 及其使用举例
 
@@ -35374,11 +35374,11 @@ Lambda 是一个**匿名函数**，我们可以把 Lambda
 
 -   从匿名类到 Lambda 的转换举例1
 
-![image-20220527101737072](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image729.png)
+![image-20220527101737072](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image729.png)
 
 -   从匿名类到 Lambda 的转换举例2
 
-![image-20220527101814203](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image730.png)
+![image-20220527101814203](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image730.png)
 
 ### 2.5 语法
 
@@ -35550,7 +35550,7 @@ Lambda 表达式：在Java 8
 根据程序的上下文，在后台推断出了参数的类型。Lambda
 表达式的类型依赖于上下文环境，是由编译器推断出来的。这就是所谓的"`类型推断`"。
 
-![image-20220527103215741](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image731.png)
+![image-20220527103215741](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image731.png)
 
 举例：
 
@@ -35581,7 +35581,7 @@ Lambda 表达式：在Java 8
 
 ### 3.2 如何理解函数式接口
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image732.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image732.png)
 
 -   Java从诞生日起就是一直倡导"一切皆对象"，在Java里面面向对象(OOP)编程是一切。但是随着python、scala等语言的兴起和新技术的挑战，Java不得不做出调整以便支持更加广泛的技术要求，即Java不但可以支持OOP还可以支持OOF（面向函数编程）
 
@@ -35605,15 +35605,15 @@ Lambda 表达式：在Java 8
 
 举例1：
 
-![image-20220527111442115](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image733.png)
+![image-20220527111442115](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image733.png)
 
 举例2：
 
-![image-20220527111621424](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image734.png)
+![image-20220527111621424](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image734.png)
 
 作为参数传递 Lambda 表达式：
 
-![image-20220527111751485](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image735.png)
+![image-20220527111751485](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image735.png)
 
 > 作为参数传递 Lambda 表达式：为了将 Lambda
 > 表达式作为参数传递，接收Lambda 表达式的参数类型必须是与该 Lambda
@@ -36561,7 +36561,7 @@ CPU，通过 CPU 实现计算。
 **3- 终止操作(终端操作)**
 终止操作的方法返回值类型就不再是Stream了，因此一旦执行终止操作，就结束整个Stream操作了。一旦执行终止操作，就执行中间操作链，最终产生结果并结束Stream。
 
-![image-20220514180803311](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image736.png)
+![image-20220514180803311](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image736.png)
 
 #### 5.4.1 创建Stream实例
 
@@ -37252,45 +37252,45 @@ static void main(String\[\] args)"这句\"废话\"。
 
 -   调出jShell
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image737.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image737.png)
 
 -   获取帮助
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image738.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image738.png)
 
 -   基本使用
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image739.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image739.png)
 
 -   导入指定的包
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image740.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image740.png)
 
 -   默认已经导入如下的所有包：（包含java.lang包）
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image741.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image741.png)
 
 -   只需按下 Tab 键，就能自动补全代码
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image742.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image742.png)
 
 -   列出当前 session 里所有有效的代码片段
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image743.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image743.png)
 
 -   查看当前 session 下所有创建过的变量
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image744.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image744.png)
 
 -   查看当前 session 下所有创建过的方法
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image745.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image745.png)
 
 > Tips：我们还可以重新定义相同方法名和参数列表的方法，即对现有方法的修改（或覆盖）。
 
 -   使用外部代码编辑器来编写 Java 代码
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image746.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image746.png)
 
 从外部文件加载源代码【HelloWorld.java】
 
@@ -37304,11 +37304,11 @@ static void main(String\[\] args)"这句\"废话\"。
 
 -   使用/open命令调用
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image747.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image747.png)
 
 -   退出jShell
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image748.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image748.png)
 
 ### 6.2 异常处理之try-catch资源关闭
 
@@ -37485,39 +37485,39 @@ try的前面可以定义流对象，try后面的()中可以直接引用流对象
 
 声明一个成员变量，并初始化值为null
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image749.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image749.png)
 
 声明一个数组变量，并为数组静态初始化（省略new的情况下）
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image750.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image750.png)
 
 没有初始化的方法内的局部变量声明
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image751.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image751.png)
 
 方法的返回值类型
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image752.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image752.png)
 
 方法的参数类型
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image753.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image753.png)
 
 构造器的参数类型
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image754.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image754.png)
 
 作为catch块中异常类型
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image755.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image755.png)
 
 Lambda表达式中函数式接口的类型
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image756.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image756.png)
 
 方法引用中函数式接口的类型
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image757.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image757.png)
 
 **注意：**
 
@@ -38578,7 +38578,7 @@ Applet API 实际上是无用的，因为所有 Web
 
 但是，在java 9 中规定"\_"不再可以单独命名标识符了，如果使用，会报错：
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image758.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image758.png)
 
 ### 8.2 JDK11：更简化的编译运行程序
 
@@ -38631,7 +38631,7 @@ gc所带来的停顿，从而提高性能。
 
 **JDK12：Shenandoah GC：低停顿时间的GC**
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image759.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image759.png)
 
 Shenandoah 垃圾回收器是 Red Hat 在 2014
 年宣布进行的一项垃圾收集器研究项目 Pauseless GC 的实现，旨在**针对 JVM
@@ -38646,7 +38646,7 @@ Shenandoah GC 主要目标是 99.9% 的暂停小于 10ms，暂停与堆大小无
 
 Shenandoah开发团队在实际应用中的测试数据：
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image760.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image760.png)
 
 **JDK15：Shenandoah垃圾回收算法转正**
 
@@ -38685,9 +38685,9 @@ ZGC的设计目标是：支持TB级内存容量，暂停时间低（\<10ms），
 ```
 -   ZGC与Shenandoah目标高度相似，在尽可能对吞吐量影响不大的前提下，实现在任意堆内存大小下都可以把垃圾收集的停顿时间限制在`十毫秒以内`的低延迟。
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image761.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image761.png)
 
-![](https://gitee.com/yeyanchen/imgbed2025/raw/master/java_sgg/image762.png)
+![](https://raw.githubusercontent.com/yeyangchen2009/img_bed/master/java_sgg/image762.png)
 
 **JDK15：ZGC 功能转正**
 

@@ -7,3 +7,7 @@
 * [商学院正课](docs/稳健理财/商学院正课/README.md)
 * [学习记录](docs/稳健理财/学习记录/README.md)
 * [陪伴群2024](docs/稳健理财/陪伴群2024/README.md)
+
+---
+
+* [关于我](/AboutMe.md)

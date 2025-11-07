@@ -12,3 +12,7 @@
 * [杂记](docs/杂记/README.md)
 * [稳健理财](docs/稳健理财/README.md)
 * [道家](docs/道家/README.md)
+
+---
+
+* [关于我](/AboutMe.md)
